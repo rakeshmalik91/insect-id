@@ -43,6 +43,7 @@ import com.rakeshmalik.insectid.pojo.InsectModel;
 import com.rakeshmalik.insectid.prediction.PredictionRunnable;
 import com.rakeshmalik.insectid.prediction.PredictionManager;
 import com.rakeshmalik.insectid.prediction.PredictionResponse;
+import com.rakeshmalik.insectid.ui.ImagePreviewDialog;
 import com.rakeshmalik.insectid.ui.PredictionAdapter;
 
 import java.util.ArrayList;
@@ -215,6 +216,19 @@ public class MainActivity extends AppCompatActivity implements UIController {
                 }
                 photoPickerHelper.showImagePickerDialog();
             });
+
+            View imageContainer = findViewById(R.id.imageContainer);
+            View.OnClickListener imageClickListener = v -> {
+                if (photoPickerHelper.getPhotoUri() != null && imageView.getDrawable() != null) {
+                    ImagePreviewDialog.show(MainActivity.this, imageView.getDrawable());
+                } else {
+                    buttonPickImage.performClick();
+                }
+            };
+            if (imageContainer != null) {
+                imageContainer.setOnClickListener(imageClickListener);
+            }
+            this.imageView.setOnClickListener(imageClickListener);
 
             android.widget.LinearLayout modelSelectorContainer = findViewById(R.id.modelSelectorContainer);
             TextView identifyModelWarning = findViewById(R.id.identifyModelWarning);

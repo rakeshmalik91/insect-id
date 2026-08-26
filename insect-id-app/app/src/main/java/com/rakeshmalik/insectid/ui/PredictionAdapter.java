@@ -68,6 +68,9 @@ public class PredictionAdapter extends RecyclerView.Adapter<PredictionAdapter.Pr
                 imageView.setImageBitmap(bitmap);
                 imageView.setScaleType(ImageView.ScaleType.CENTER_CROP);
                 
+                // Clicking an image in the prediction results opens a large preview popup
+                imageView.setOnClickListener(v -> ImagePreviewDialog.show(context, bitmap));
+                
                 GridLayout.LayoutParams params = new GridLayout.LayoutParams();
                 params.width = imageSize;
                 params.height = imageSize;
