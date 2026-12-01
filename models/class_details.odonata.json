@@ -608,11 +608,19 @@
     "zyxomma-petiolatum": {
         "name": "Brown Dusk Hawk"
     },
-    "aciagrion-spp": {},
-    "acrogomphus-fraseri": {},
-    "aeshna-spp": {},
+    "aciagrion-spp": {
+        "name": "Slims spp."
+    },
+    "acrogomphus-fraseri": {
+        "name": "Fraser’s Clubtail"
+    },
+    "aeshna-spp": {
+        "name": "Typical Darners spp."
+    },
     "agriocnemis-clauseni": {},
-    "agriocnemis-spp": {},
+    "agriocnemis-spp": {
+        "name": "Wisps And Midgets spp."
+    },
     "amphithemis-vacillans": {},
     "anisogomphus-bivittatus": {},
     "anisogomphus-caudalis": {},
@@ -622,27 +630,41 @@
     "anisopleura-vallei": {},
     "anotogaster-basalis": {},
     "anotogaster-nipalensis": {},
-    "aristocypha-cuneata": {},
-    "aristocypha-fenestrella": {},
+    "aristocypha-cuneata": {
+        "name": "Blue-wedge Jewel"
+    },
+    "aristocypha-fenestrella": {
+        "name": "Peacock Jewel"
+    },
     "aristocypha-hilaryae": {},
-    "aristocypha-quadrimaculata": {},
+    "aristocypha-quadrimaculata": {
+        "name": "Four Spotted Jewel"
+    },
     "aristocypha-spp": {},
     "aristocypha-spuria": {},
-    "asiagomphus-nilgiricus": {},
+    "asiagomphus-nilgiricus": {
+        "name": "Nilgiri Clubtail"
+    },
     "asiagomphus-odoneli": {},
     "bayadera-hyalina": {},
     "bayadera-indica": {},
     "bayadera-spp": {},
     "burmagomphus-divaricatus": {},
     "burmagomphus-hasimaricus": {},
-    "burmagomphus-laidlawi": {},
+    "burmagomphus-laidlawi": {
+        "name": "Plain Sinuate Clubtail"
+    },
     "burmagomphus-sivalikensis": {},
-    "caconeura-risi": {},
+    "caconeura-risi": {
+        "name": "Wayanad Bambootail"
+    },
     "caconeura-spp": {},
     "caconeura-t-coerulea": {},
     "calicnemia-carminea": {},
     "calicnemia-erythromelas": {},
-    "calicnemia-eximia": {},
+    "calicnemia-eximia": {
+        "name": "Scarlet Openwing"
+    },
     "calicnemia-imitans": {},
     "calicnemia-miles": {},
     "calicnemia-miniata": {},
@@ -665,13 +687,25 @@
     "coeliccia-schmidti": {},
     "coeliccia-svihleri": {},
     "cordulegaster-brevistigma": {},
-    "crocothemis-spp": {},
-    "cyclogomphus-flavoannulatus": {},
-    "cyclogomphus-heterostylus": {},
+    "crocothemis-spp": {
+        "name": "Scarlet Skimmers spp."
+    },
+    "cyclogomphus-flavoannulatus": {
+        "name": "Yellow Paddled Clubtail"
+    },
+    "cyclogomphus-heterostylus": {
+        "name": "Paddled Clubtail"
+    },
     "cyclogomphus-spp": {},
-    "cyclogomphus-wilkinsi": {},
-    "cyclogomphus-ypsilon": {},
-    "davidioides-martini": {},
+    "cyclogomphus-wilkinsi": {
+        "name": "Wilkinson's Clubtail"
+    },
+    "cyclogomphus-ypsilon": {
+        "name": "Y-marked Clubtail"
+    },
+    "davidioides-martini": {
+        "name": "Syrandiri Clubtail"
+    },
     "davidius-aberrans": {},
     "davidius-davidi": {},
     "davidius-davidii": {},
@@ -679,76 +713,140 @@
     "dysphaea-gloriosa": {},
     "elattoneura-campioni": {},
     "elattoneura-coomansi": {},
-    "elattoneura-tetrica": {},
-    "epophthalmia-frontalis": {},
-    "esme-cyaneovittata": {},
-    "esme-longistyla": {},
+    "elattoneura-tetrica": {
+        "name": "Black And Yellow Bambootail"
+    },
+    "epophthalmia-frontalis": {
+        "name": "Spotted Torrent Hawk"
+    },
+    "esme-cyaneovittata": {
+        "name": "Palani Bambootail"
+    },
+    "esme-longistyla": {
+        "name": "Nilgiri Bambootail"
+    },
     "euphaea-masoni": {},
     "euphaea-ochracea": {},
     "euthygomphus-martini": {},
     "gomphidia-podhigai": {},
-    "gomphidia-t-nigrum": {},
+    "gomphidia-t-nigrum": {
+        "name": "Fingertails"
+    },
     "gynacanthaeschna-sikkima": {},
     "heliocypha-biforata": {},
     "heliogomphus-spirillus": {},
     "hylaeothemis-gardeneri": {},
     "ictinogomphus-angulosus": {},
     "ictinogomphus-distinctus": {},
-    "ictinogomphus-spp": {},
-    "idionyx-corona": {},
-    "idionyx-saffronata": {},
+    "ictinogomphus-spp": {
+        "name": "Tigertails spp."
+    },
+    "idionyx-corona": {
+        "name": "Mountain Daggerhead"
+    },
+    "idionyx-saffronata": {
+        "name": "Saffron Daggerhead"
+    },
     "idionyx-stevensi": {},
-    "idionyx-travancorensis": {},
+    "idionyx-travancorensis": {
+        "name": "Travancore Daggerhead"
+    },
     "indocnemis-orang": {},
     "ischnura-inarmata": {},
     "ischnura-mildredae": {},
     "ischnura-rufostigma": {},
-    "ischnura-spp": {},
+    "ischnura-spp": {
+        "name": "Forktails spp."
+    },
     "lamelligomphus-biforceps": {},
     "lamelligomphus-risi": {},
-    "lestes-patricia": {},
-    "lestes-spp": {},
+    "lestes-patricia": {
+        "name": "Black-banded Spreadwing"
+    },
+    "lestes-spp": {
+        "name": "Pond Spreadwings spp."
+    },
     "lestes-thoracicus": {},
     "libellago-balus": {},
     "libellago-blanda": {},
-    "lyriothemis-acigastra": {},
-    "lyriothemis-bivittata": {},
+    "lyriothemis-acigastra": {
+        "name": "Little Bloodtail"
+    },
+    "lyriothemis-bivittata": {
+        "name": "Two Banded Bloodtail"
+    },
     "lyriothemis-mortoni": {},
     "lyriothemis-spp": {},
     "lyriothemis-tricolor": {},
-    "macrogomphus-annulatus": {},
+    "macrogomphus-annulatus": {
+        "name": "Deccan Bowtail"
+    },
     "macrogomphus-montanus": {},
     "macrogomphus-seductus": {},
-    "macromia-bellicosa": {},
-    "macromia-cingulata": {},
-    "macromia-ellisoni": {},
+    "macromia-bellicosa": {
+        "name": "Militant Torrent Hawk"
+    },
+    "macromia-cingulata": {
+        "name": "Rambur’s Torrent Hawk"
+    },
+    "macromia-ellisoni": {
+        "name": "Coorg Torrent Hawk"
+    },
     "macromia-flavicincta": {},
     "macromia-flavocolorata": {},
-    "macromia-indica": {},
-    "macromia-irata": {},
+    "macromia-indica": {
+        "name": "Indian Torrent Hawk"
+    },
+    "macromia-irata": {
+        "name": "Fraser’s Torrent Hawk"
+    },
     "macromia-moorei": {},
-    "macromidia-donaldi": {},
+    "macromidia-donaldi": {
+        "name": "Dark Daggerhead"
+    },
     "matrona-basilaris": {},
     "matrona-nigripectus": {},
     "megalestes-gyalsey": {},
     "megalestes-irma": {},
     "megalestes-micans": {},
     "megalogomphus-flavicolor": {},
-    "megalogomphus-hannyngtoni": {},
+    "megalogomphus-hannyngtoni": {
+        "name": "Giant Clubtail"
+    },
     "megalogomphus-smithii": {},
-    "megalogomphus-superbus": {},
-    "melanoneura-bilineata": {},
-    "melligomphus-acinaces": {},
-    "merogomphus-longistigma": {},
-    "merogomphus-tamaracherriensis": {},
-    "microgomphus-souteri": {},
-    "microgomphus-torquatus": {},
-    "mortonagrion-aborense": {},
-    "mortonagrion-varralli": {},
+    "megalogomphus-superbus": {
+        "name": "Beautiful Clubtail"
+    },
+    "melanoneura-bilineata": {
+        "name": "Malabar Bambootail"
+    },
+    "melligomphus-acinaces": {
+        "name": "Laidlaw’s Clawtail"
+    },
+    "merogomphus-longistigma": {
+        "name": "Long Legged Clubtail"
+    },
+    "merogomphus-tamaracherriensis": {
+        "name": "Malabar Long-legged Clubtail"
+    },
+    "microgomphus-souteri": {
+        "name": "Pygmy Clubtail"
+    },
+    "microgomphus-torquatus": {
+        "name": "Collared Pygmy Clubtail"
+    },
+    "mortonagrion-aborense": {
+        "name": "Blue Midget"
+    },
+    "mortonagrion-varralli": {
+        "name": "Brown Dartlet"
+    },
     "neallogaster-hermionae": {},
     "nepogomphus-modestus": {},
     "nepogomphus-walli": {},
-    "neurothemis-intermedia": {},
+    "neurothemis-intermedia": {
+        "name": "Paddyfield Parasol"
+    },
     "nychogomphus-duaricus": {},
     "ophiogomphus-reductus": {},
     "orientogomphus-indicus": {},
@@ -762,14 +860,24 @@
     "planaeschna-poumai": {},
     "planaeschna-spp": {},
     "platygomphus-dolabratus": {},
-    "platylestes-platystylus": {},
+    "platylestes-platystylus": {
+        "name": "Green-eyed Spreadwing"
+    },
     "polycanthagyna-erythromelas": {},
     "protosticta-fraseri": {},
-    "protosticta-hearseyi": {},
+    "protosticta-hearseyi": {
+        "name": "Little Reedtail"
+    },
     "protosticta-himalaica": {},
-    "protosticta-mortoni": {},
-    "protosticta-spp": {},
-    "pseudagrion-pilidorsum": {},
+    "protosticta-mortoni": {
+        "name": "Blue-necked Reedtail"
+    },
+    "protosticta-spp": {
+        "name": "Reedtails spp."
+    },
+    "pseudagrion-pilidorsum": {
+        "name": "Red Sprite"
+    },
     "sarasaeschna-khasiana": {},
     "scalmogomphus-bistrigatus": {},
     "scalmogomphus-schmidti": {},
@@ -779,10 +887,18 @@
     "stylogomphus-inglisi": {},
     "sympetrum-orientale": {},
     "sympetrum-speciosum": {},
-    "sympetrum-spp": {},
-    "tetracanthagyna-waterhousei": {},
-    "tramea-transmarina": {},
-    "tramea-virginia": {},
+    "sympetrum-spp": {
+        "name": "Meadowhawks spp."
+    },
+    "tetracanthagyna-waterhousei": {
+        "name": "Giant River Hawker"
+    },
+    "tramea-transmarina": {
+        "name": "Red Glider"
+    },
+    "tramea-virginia": {
+        "name": "Saddlebag Glider"
+    },
     "vestalaria-smaragdina": {},
     "zyxomma-breviventre": {},
     "aciagrion-hisopa": {
@@ -830,10 +946,14 @@
     "acrogomphus-mohani": {},
     "agriocnemis-corbeti": {},
     "agriocnemis-dabreui": {},
-    "agriocnemis-nana": {},
+    "agriocnemis-nana": {
+        "name": "Dwarf Wisp"
+    },
     "agrionoptera-dorothea": {},
     "amphithemis-curvistyla": {},
-    "anax-panybeus": {},
+    "anax-panybeus": {
+        "name": "Arrow Emperor"
+    },
     "anisogomphus-orites": {},
     "anormogomphus-heteropterus": {},
     "anormogomphus-kiritschenkoi": {},
@@ -842,7 +962,9 @@
     "bayadera-kali": {},
     "bayadera-longicauda": {},
     "burmargiolestes-laidlawi": {},
-    "caconeura-gomphoides": {},
+    "caconeura-gomphoides": {
+        "name": "Pale-spotted Bambootail"
+    },
     "caconeura-obscura": {},
     "calicnemia-doonensis": {},
     "calicnemia-mukherjeei": {},
@@ -852,7 +974,9 @@
     "cephalaeschna-klapperichi": {},
     "cephalaeschna-masoni": {},
     "cephalaeschna-orbifrons": {},
-    "ceriagrion-auranticum": {},
+    "ceriagrion-auranticum": {
+        "name": "Orange-tailed Sprite"
+    },
     "ceriagrion-coeruleum": {},
     "chlorogomphus-brevistigma": {},
     "chlorogomphus-schmidti": {},
@@ -872,13 +996,23 @@
     "drepanosticta-annandalei": {},
     "drepanosticta-polychromatica": {},
     "elattoneura-nihari": {},
-    "elattoneura-souteri": {},
-    "enallagma-immsi": {},
+    "elattoneura-souteri": {
+        "name": "Red-striped Bambootail"
+    },
+    "enallagma-immsi": {
+        "name": "American Bluets"
+    },
     "enallagma-insula": {},
     "enallagma-risi": {},
-    "epallage-fatime": {},
-    "epiophlebia-laidlawi": {},
-    "epophthalmia-vittigera": {},
+    "epallage-fatime": {
+        "name": "Odalisque"
+    },
+    "epiophlebia-laidlawi": {
+        "name": "Himalayan Relict Dragonfly"
+    },
+    "epophthalmia-vittigera": {
+        "name": "Pond Cruiser"
+    },
     "gynacantha-albistyla": {},
     "gynacantha-anandmati": {},
     "gynacantha-andamanae": {},
@@ -893,41 +1027,71 @@
     "heliogomphus-kalarensis": {},
     "heliogomphus-selysi": {},
     "himalagrion-exclamatione": {},
-    "ictinogomphus-atrox": {},
+    "ictinogomphus-atrox": {
+        "name": "Tigertails"
+    },
     "ictinogomphus-kishori": {},
-    "ictinogomphus-pertinax": {},
-    "idionyx-galeata": {},
+    "ictinogomphus-pertinax": {
+        "name": "Common Flangetail"
+    },
+    "idionyx-galeata": {
+        "name": "Minaret Daggerhead"
+    },
     "idionyx-imbricata": {},
     "idionyx-intricata": {},
-    "idionyx-minima": {},
+    "idionyx-minima": {
+        "name": "Little Daggerhead"
+    },
     "idionyx-nadganiensis": {},
     "idionyx-nilgiriensis": {},
     "idionyx-optata": {},
     "idionyx-periyashola": {},
-    "idionyx-rhinoceroides": {},
+    "idionyx-rhinoceroides": {
+        "name": "Rhinoceros Daggerhead"
+    },
     "indocypha-vittata": {},
-    "ischnura-elegans": {},
-    "ischnura-null": {},
-    "libellago-aurantiaca": {},
-    "lyriothemis-cleis": {},
+    "ischnura-elegans": {
+        "name": "Blue-tailed Damselfly"
+    },
+    "ischnura-null": {
+        "name": "Bluetails"
+    },
+    "libellago-aurantiaca": {
+        "name": "Fiery Gem"
+    },
+    "lyriothemis-cleis": {
+        "name": "Bombardier"
+    },
     "macrogomphus-spp": {},
-    "macromia-annaimalaiensis": {},
-    "macromia-cupricincta": {},
+    "macromia-annaimalaiensis": {
+        "name": "Annaimalai Torrent Hawk"
+    },
+    "macromia-cupricincta": {
+        "name": "Angled-winged Cruiser"
+    },
     "macromia-flavovittata": {},
-    "macromia-ida": {},
+    "macromia-ida": {
+        "name": "Mountain Torrent Hawk"
+    },
     "macromia-pallida": {},
     "macromia-whitei": {},
     "macromidia-spp": {},
     "megalogomphus-bicornutus": {},
-    "microgomphus-chelifer": {},
+    "microgomphus-chelifer": {
+        "name": "Tiny Sheartail"
+    },
     "microgomphus-verticalis": {},
     "neallogaster-annandalei": {},
     "neallogaster-latifrons": {},
     "neallogaster-ornata": {},
     "neallogaster-schmidti": {},
-    "neurothemis-ramburi": {},
+    "neurothemis-ramburi": {
+        "name": "Red Percher"
+    },
     "nychogomphus-saundersii": {},
-    "nychogomphus-striatus": {},
+    "nychogomphus-striatus": {
+        "name": "Striated Clawtail"
+    },
     "oligoaeschna-andamani": {},
     "onychargia-indica": {},
     "onychogomphus-cacharicus": {},
@@ -938,7 +1102,9 @@
     "ophiogomphus-cerastis": {},
     "orthetrum-anceps": {},
     "orthetrum-martensi": {},
-    "orthetrum-testaceaum": {},
+    "orthetrum-testaceaum": {
+        "name": "Orange Skimmer"
+    },
     "paragomphus-lindgreni": {},
     "periaeschna-flinti": {},
     "periaeschna-lebasi": {},
@@ -946,10 +1112,14 @@
     "periaeschna-nocturnalis": {},
     "petaliaeschna-fletcheri": {},
     "planaeschna-intersedens": {},
-    "platycnemis-dealbata": {},
+    "platycnemis-dealbata": {
+        "name": "Ivory Featherleg"
+    },
     "polycanthagyna-ornithocephala": {},
     "prodasineura-odoneli": {},
-    "protosticta-rufostigma": {},
+    "protosticta-rufostigma": {
+        "name": "Agasthyamalai Reedtail"
+    },
     "pseudagrion-bidentatum": {},
     "pseudagrion-laidlawi": {},
     "pseudocopera-superplatypes": {},
@@ -958,14 +1128,20 @@
     "rhinocypha-immaculata": {},
     "rhinocypha-trimaculata": {},
     "rhinocypha-vitrinella": {},
-    "rhyothemis-obsolescens": {},
+    "rhyothemis-obsolescens": {
+        "name": "Bronze Flutterer"
+    },
     "sarasaeschna-martini": {},
     "sarasaeschna-speciosa": {},
     "schmidtiphaea-schmidi": {},
     "sympetrum-durum": {},
     "sympetrum-himalayanum": {},
     "sympetrum-hypomelas": {},
-    "tramea-eurybia": {},
-    "vestalis-submontana": {},
+    "tramea-eurybia": {
+        "name": "Dune Glider"
+    },
+    "vestalis-submontana": {
+        "name": "Montane Forest Glory"
+    },
     "watanabeopetalia-atkinsoni": {}
 }

@@ -4361,7 +4361,9 @@
     "achrosis-rondelaria": {},
     "achrosis-rufescens": {},
     "achrosis-spp": {},
-    "achyra-massalis": {},
+    "achyra-massalis": {
+        "name": "Ombava"
+    },
     "acidon-nigrobasis": {},
     "acmeshachia-albifascia": {},
     "acmeshachia-gigantea": {},
@@ -4372,7 +4374,9 @@
     "acontia-catenula": {},
     "acontia-crocata": {},
     "acontia-marmoralis": {},
-    "acontia-nitidula": {},
+    "acontia-nitidula": {
+        "name": "Brixton Beauty"
+    },
     "acontia-opalinoides": {},
     "acontia-spp": {},
     "acosmeryx-akanshi": {},
@@ -4389,14 +4393,18 @@
     "adisura-spp": {},
     "adites-pseudohilaris": {},
     "adixoa-trizonata": {},
-    "adoxophyes-privatana": {},
+    "adoxophyes-privatana": {
+        "name": "Appleleaf-curling Moth"
+    },
     "adoxophyes-spp": {},
     "adrapsa-ablualis": {},
     "adrapsa-abnormalis": {},
     "adrapsa-geometroides": {},
     "aedia-leucomelas-complex": {},
     "aegocera-bimacula": {},
-    "aegocera-venulia": {},
+    "aegocera-venulia": {
+        "name": "Red Masked Noctuid Moth"
+    },
     "aemene-maculifascia": {},
     "aeolanthes-cyclantha": {},
     "aeolanthes-rhodochrysa": {},
@@ -4451,7 +4459,9 @@
     "alcis-nilgirica": {},
     "alcis-periphracta": {},
     "alcis-perspicuata": {},
-    "alcis-spp": {},
+    "alcis-spp": {
+        "name": "Animals spp."
+    },
     "alcis-sublimis": {},
     "alcis-variegata": {},
     "allata-spp": {},
@@ -4468,37 +4478,53 @@
     "amana-angulifera": {},
     "amata-bicincta": {},
     "amata-compta": {},
-    "amata-cyssea": {},
+    "amata-cyssea": {
+        "name": "Seven-spotted Handmaiden Moth"
+    },
     "amata-divisa": {},
     "amata-elongata": {},
     "amata-extensa": {},
-    "amata-passalis": {},
+    "amata-passalis": {
+        "name": "Sandalwood Defoliator"
+    },
     "amata-sperbius": {},
-    "amata-spp": {},
+    "amata-spp": {
+        "name": "Handmaidens spp."
+    },
     "amblychia-angeronaria": {},
     "amblychia-hymenaria": {},
     "amblychia-nimia": {},
     "amblychia-pardicelata": {},
     "ambulyx-aglaia": {},
     "ambulyx-belli": {},
-    "ambulyx-substrigilis": {},
+    "ambulyx-substrigilis": {
+        "name": "Dark-based Gliding Hawkmoth"
+    },
     "amerila-eugenia": {},
     "amerila-omissa": {},
-    "amerila-spp": {},
+    "amerila-spp": {
+        "name": "Frothers spp."
+    },
     "amesia-aliris": {},
     "amesia-sanguiflua": {},
     "ammatho-cuneonotatus": {},
-    "ammatho-spp": {},
+    "ammatho-spp": {
+        "name": "Ammatho (Ammatho) spp."
+    },
     "ammatho-umbrosa": {},
     "amphigonia-hepatizans": {},
     "amraica-recursaria": {},
     "amurilla-rubra": {},
-    "amyna-punctum": {},
+    "amyna-punctum": {
+        "name": "White Point"
+    },
     "amyna-spp": {},
     "anabasis-obliquifasciella": {},
     "anabelcia-kala": {},
     "anabelcia-nepalensis": {},
-    "anadevidia-peponis": {},
+    "anadevidia-peponis": {
+        "name": "Snake Gourd Semilooper"
+    },
     "analyta-apicalis": {},
     "analyta-diaphana": {},
     "anaplectoides-tamsi": {},
@@ -4513,8 +4539,12 @@
     "anoba-lunifera": {},
     "anoba-pectinata": {},
     "anoba-polyspila": {},
-    "anoba-spp": {},
-    "anomini-genera-spp": {},
+    "anoba-spp": {
+        "name": "Animals spp."
+    },
+    "anomini-genera-spp": {
+        "name": "Animals spp."
+    },
     "anomis-figlina": {},
     "anomis-involuta": {},
     "anomis-mesogona": {},
@@ -4528,7 +4558,9 @@
     "anticarsia-irrorata": {},
     "anticrates-anticlina": {},
     "anticrates-spp": {},
-    "antigastra-catalaunalis": {},
+    "antigastra-catalaunalis": {
+        "name": "Sesame Leafroller"
+    },
     "antimimistis-attenuata": {},
     "antipercnia-belluaria": {},
     "antitrisuloides-catocalina": {},
@@ -4569,9 +4601,13 @@
     "arctornis-marginata": {},
     "arctornis-spp": {},
     "arcyophora-icterica": {},
-    "areas-galactina": {},
+    "areas-galactina": {
+        "name": "Milky Tiger Moth"
+    },
     "areas-imperialis": {},
-    "argina-astrea": {},
+    "argina-astrea": {
+        "name": "Crotalaria Pod Borer"
+    },
     "argonestis-flammans": {},
     "arguda-spp": {},
     "argyrocosma-inductaria": {},
@@ -4594,14 +4630,18 @@
     "arna-bipunctapex": {},
     "aroa-campbelli": {},
     "aroa-clara": {},
-    "aroa-spp": {},
+    "aroa-spp": {
+        "name": "Animals spp."
+    },
     "aroana-rubra": {},
     "arsacia-rectalis": {},
     "artaxa-digramma": {},
     "artaxa-guttata": {},
     "artaxa-spp": {},
     "artaxa-vitellina": {},
-    "artena-dotata": {},
+    "artena-dotata": {
+        "name": "White-underwing Artena"
+    },
     "artena-lacteicincta": {},
     "artena-rubida": {},
     "artena-submira": {},
@@ -4613,7 +4653,9 @@
     "arytrurides-inornata": {},
     "ascotis-spp": {},
     "asinduma-olivana": {},
-    "asota-canaraica": {},
+    "asota-canaraica": {
+        "name": "Kanara Tiger Moth"
+    },
     "asota-ficus": {},
     "asota-heliconia": {},
     "asota-paphos": {},
@@ -4657,7 +4699,9 @@
     "auzatellodes-hyalinata": {},
     "auzea-arenosa": {},
     "auzea-rufifrontata": {},
-    "avatha-discolor": {},
+    "avatha-discolor": {
+        "name": "Discolor Noctuid Moth"
+    },
     "avatha-garthei": {},
     "avatha-leksawasdi": {},
     "avatha-uloptera": {},
@@ -4676,7 +4720,9 @@
     "baniana-semilugens": {},
     "banisia-spp": {},
     "baodera-khasiana": {},
-    "baorisa-hieroglyphica": {},
+    "baorisa-hieroglyphica": {
+        "name": "Picasso Moth"
+    },
     "baradesa-lithosioides": {},
     "baradesa-omissa": {},
     "baroa-punctivaga": {},
@@ -4693,7 +4739,9 @@
     "bastilla-amygdalis": {},
     "bastilla-analis": {},
     "bastilla-arctotaenia": {},
-    "bastilla-arcuata": {},
+    "bastilla-arcuata": {
+        "name": "Arcuate Passenger Moth"
+    },
     "bastilla-conficiens": {},
     "bastilla-crameri": {},
     "bastilla-fulvotaenia": {},
@@ -4733,22 +4781,34 @@
     "blasticorhinus-rivulosa": {},
     "blasticorhinus-varius": {},
     "blastobasis-spp": {},
-    "blenina-spp": {},
+    "blenina-spp": {
+        "name": "Bleninae spp."
+    },
     "blepharoctenucha-virescens": {},
-    "boarmiini-genera-spp": {},
-    "bocana-manifestalis": {},
+    "boarmiini-genera-spp": {
+        "name": "Animals spp."
+    },
+    "bocana-manifestalis": {
+        "name": "Moth"
+    },
     "bocchoris-ciliata": {},
     "bocula-marginata": {},
     "bocula-spp": {},
     "boeotarcha-martinalis": {},
-    "boletobiinae-genera-spp": {},
+    "boletobiinae-genera-spp": {
+        "name": "Animals spp."
+    },
     "bombycinae-genera-spp": {},
-    "bombyx-huttoni": {},
+    "bombyx-huttoni": {
+        "name": "Chocolate-Tipped Silkmoth"
+    },
     "bombyx-incomposita": {},
     "borbacha-pardaria": {},
     "borbotana-nivifascia": {},
     "bosara-albitornalis": {},
-    "botyodes-asialis": {},
+    "botyodes-asialis": {
+        "name": "Asian Tear Sucker"
+    },
     "botyodes-diniasalis": {},
     "botyodes-principalis": {},
     "bradina-adhaesalis": {},
@@ -4756,7 +4816,9 @@
     "bradina-diagonalis": {},
     "bradina-spp": {},
     "bradina-translinealis": {},
-    "brenthia-spp": {},
+    "brenthia-spp": {
+        "name": "Peacock Moths spp."
+    },
     "brevipecten-captata": {},
     "brihaspa-atrostigmella": {},
     "britha-pactalis": {},
@@ -4769,7 +4831,9 @@
     "burmeia-leesi": {},
     "buzara-onelia": {},
     "cacochloris-uvidula": {},
-    "cadarena-pudoraria": {},
+    "cadarena-pudoraria": {
+        "name": "Purple-edged Pearl"
+    },
     "caduca-albopunctata": {},
     "caeneressa-diaphana": {},
     "caissa-spp": {},
@@ -4805,21 +4869,29 @@
     "calliteara-angulata": {},
     "calliteara-cerigoides": {},
     "calliteara-complicata": {},
-    "calliteara-grotei": {},
-    "calliteara-horsfieldii": {},
+    "calliteara-grotei": {
+        "name": "Grote's Tussock Moth"
+    },
+    "calliteara-horsfieldii": {
+        "name": "Horsfield's Tussock Moth"
+    },
     "calliteara-siniaevi": {},
     "calliteara-spp": {},
     "callizygaena-auratus": {},
     "callocasta-persimilis": {},
     "callopistria-callopistrioides": {},
     "callopistria-guttulalis": {},
-    "callopistria-maillardi": {},
+    "callopistria-maillardi": {
+        "name": "Maillard's Fern Moth"
+    },
     "callopistria-minuta": {},
     "callopistria-placodoides": {},
     "callopistria-pulchrilinea": {},
     "callopistria-repleta": {},
     "callopistria-rivularis": {},
-    "callopistria-spp": {},
+    "callopistria-spp": {
+        "name": "Fern Moths spp."
+    },
     "callopistria-thalpophiloides": {},
     "calluga-costalis": {},
     "callyna-costiplaga": {},
@@ -4832,12 +4904,16 @@
     "calymera-picta": {},
     "calyptra-ophideroides": {},
     "calyptra-pseudobicolor": {},
-    "calyptra-spp": {},
+    "calyptra-spp": {
+        "name": "Vampire Moths And Allies spp."
+    },
     "camadena-vespertilionis": {},
     "camptochilus-reticulatum": {},
     "camptoloma-binotatum": {},
     "camptomastix-hisbonalis": {},
-    "campylotes-desgodinsi": {},
+    "campylotes-desgodinsi": {
+        "name": "Fiery Campylotes"
+    },
     "cania-sericea": {},
     "cania-spp": {},
     "canucha-miranda": {},
@@ -4877,7 +4953,9 @@
     "ceryx-diptera": {},
     "chabula-acamasalis": {},
     "chabula-telphusalis": {},
-    "chabulina-onychinalis": {},
+    "chabulina-onychinalis": {
+        "name": "Swan Plant Flower Moth"
+    },
     "chabulina-tenera": {},
     "chadisra-bipars": {},
     "chadisra-bipartita": {},
@@ -4885,14 +4963,18 @@
     "chalcidica-minea": {},
     "chalcidoptera-appensalis": {},
     "chalcidoptera-emissalis": {},
-    "chalciope-mygdon": {},
+    "chalciope-mygdon": {
+        "name": "Triangular-striped Moth"
+    },
     "chalcophaedra-zuleika": {},
     "chalcoscelides-castaneipars": {},
     "chalcosia-albata": {},
     "chalcosia-diana": {},
     "chalcosiopsis-variata": {},
     "chalyboclydon-marginata": {},
-    "chamaesphecia-xanthosticta": {},
+    "chamaesphecia-xanthosticta": {
+        "name": "Chamaesphecia (Scopulosphecia) Xanthosticta"
+    },
     "chamaita-neuropteroides": {},
     "chamaita-nympha": {},
     "chandica-quadripennis": {},
@@ -4950,7 +5032,9 @@
     "chrysocraspeda-iole": {},
     "chrysocraspeda-sanguinea": {},
     "chrysocraspeda-spp": {},
-    "chrysodeixis-eriosoma": {},
+    "chrysodeixis-eriosoma": {
+        "name": "Green Garden Looper"
+    },
     "chrysodeixis-permissa": {},
     "chrysodeixis-spp": {},
     "chrysopera-combinans": {},
@@ -4985,12 +5069,16 @@
     "cleora-spp": {},
     "clethrophora-gonophora": {},
     "clethrorasa-pilcheri": {},
-    "clostera-anachoreta": {},
+    "clostera-anachoreta": {
+        "name": "Scarce Chocolate-tip"
+    },
     "clostera-costicomma": {},
     "clostera-fulgurita": {},
     "clostera-pallida": {},
     "clostera-restitura": {},
-    "clostera-spp": {},
+    "clostera-spp": {
+        "name": "Closteras spp."
+    },
     "cnaphalocrocis-patnalis": {},
     "cnaphalocrocis-rutilalis": {},
     "cnaphalocrocis-spp": {},
@@ -5009,7 +5097,9 @@
     "comibaena-quadrinotata": {},
     "comibaena-spp": {},
     "comibaena-striataria": {},
-    "comibaenini-genera-spp": {},
+    "comibaenini-genera-spp": {
+        "name": "Animals spp."
+    },
     "comocritis-cyanobactra": {},
     "comocritis-olympia": {},
     "comostola-caerulea": {},
@@ -5025,7 +5115,9 @@
     "comostola-turgescens": {},
     "comparmustilia-sphingiformis": {},
     "condate-purpurea": {},
-    "condica-spp": {},
+    "condica-spp": {
+        "name": "Groundlings And Allies spp."
+    },
     "conogethes-sahyadriensis": {},
     "conogethes-semifascialis-complex": {},
     "conogethes-spp": {},
@@ -5047,16 +5139,26 @@
     "coryptilum-rutilella": {},
     "cosmia-restituta": {},
     "cosmoclostis-spp": {},
-    "cossidae-genera-spp": {},
+    "cossidae-genera-spp": {
+        "name": "Carpenter And Leopard Moths spp."
+    },
     "costicoma-exangulata": {},
     "cotachena-pubescens": {},
     "cotachena-spp": {},
     "cozola-xanthopera": {},
-    "crambidae-genera-spp": {},
-    "crambinae-genera-spp": {},
+    "crambidae-genera-spp": {
+        "name": "Grass Moths spp."
+    },
+    "crambinae-genera-spp": {
+        "name": "Crambine Snout Moths spp."
+    },
     "craspediopsis-bimaculata": {},
-    "creatonotos-gangis-interrupta-complex": {},
-    "creatonotos-transiens": {},
+    "creatonotos-gangis-interrupta-complex": {
+        "name": "Baphomet Moth"
+    },
+    "creatonotos-transiens": {
+        "name": "Clouded Tiger Moth"
+    },
     "cretonia-spp": {},
     "cretonia-vegetus": {},
     "cricula-agria": {},
@@ -5095,7 +5197,9 @@
     "cyana-moelleri": {},
     "cyana-peregrina": {},
     "cyana-perornata": {},
-    "cyana-puella": {},
+    "cyana-puella": {
+        "name": "Red-striped Tiger Moth"
+    },
     "cyana-puer": {},
     "cyana-signa": {},
     "cyana-spp": {},
@@ -5105,8 +5209,12 @@
     "cyclodes-omma": {},
     "cyclophora-obstataria": {},
     "cyclosia-imitans": {},
-    "cyclosia-latipennis": {},
-    "cyclosia-midamia": {},
+    "cyclosia-latipennis": {
+        "name": "Wide Winged Jewel"
+    },
+    "cyclosia-midamia": {
+        "name": "Blue-spotted Jewel Moth"
+    },
     "cyclosia-panthona": {},
     "cyclosiella-dulcicula": {},
     "cyclothea-disjuncta": {},
@@ -5165,9 +5273,13 @@
     "deuterocopus-spp": {},
     "diasemia-accalis": {},
     "diasemia-spp": {},
-    "diasemiopsis-ramburialis": {},
+    "diasemiopsis-ramburialis": {
+        "name": "Vagrant China-mark"
+    },
     "diathraustodes-fulvofusa": {},
-    "dichagyris-flammatra": {},
+    "dichagyris-flammatra": {
+        "name": "Black Collar Moth"
+    },
     "dichocrocis-bistrigalis": {},
     "dichocrocis-definita": {},
     "dichocrocis-festivalis": {},
@@ -5190,7 +5302,9 @@
     "digama-insulana": {},
     "digama-marchalii": {},
     "dindica-subrosea": {},
-    "dindicodes-apicalis": {},
+    "dindicodes-apicalis": {
+        "name": "Woodmoss Moth"
+    },
     "dindicodes-crocina": {},
     "dindicodes-harutai": {},
     "diomea-lignicolora": {},
@@ -5245,11 +5359,17 @@
     "dysodia-rajah": {},
     "dysodia-spp": {},
     "dysodia-viridatrix": {},
-    "dysphania-andamana": {},
+    "dysphania-andamana": {
+        "name": "Andaman False Tiger Moth"
+    },
     "dysphania-nelera": {},
     "dysphania-palmyra": {},
-    "dysphania-percota": {},
-    "dysphania-spp": {},
+    "dysphania-percota": {
+        "name": "Blue Tiger Moth"
+    },
+    "dysphania-spp": {
+        "name": "False Tiger Moths spp."
+    },
     "dysphania-subrepleta": {},
     "dysstroma-albiangulata": {},
     "dysstroma-cinereata": {},
@@ -5270,16 +5390,22 @@
     "ectoblemma-rosella": {},
     "ectropidia-shoreae": {},
     "ectropidia-spp": {},
-    "ectropis-spp": {},
+    "ectropis-spp": {
+        "name": "Engrailed Moths spp."
+    },
     "edosa-spp": {},
-    "egens-egens": {},
+    "egens-egens": {
+        "name": "Animals"
+    },
     "egnasia-accingalis": {},
     "egnasia-ephyrodalis": {},
     "eilicrinia-flava": {},
     "elaphria-conjugata": {},
     "electrophaes-spp": {},
     "elibia-dolichoides": {},
-    "elophila-difflualis": {},
+    "elophila-difflualis": {
+        "name": "Asian China-mark"
+    },
     "elophila-scitalis": {},
     "elophila-spp": {},
     "elusa-spp": {},
@@ -5298,7 +5424,9 @@
     "enispa-regulata": {},
     "enispa-rosellaria": {},
     "enispa-rosellus": {},
-    "enispa-spp": {},
+    "enispa-spp": {
+        "name": "Enispa Schioedte & Meinert (1884) Non Walker (1866) spp."
+    },
     "enispa-vinacea": {},
     "ennominae-genera-spp": {},
     "entomogramma-fautrix": {},
@@ -5323,7 +5451,9 @@
     "epicrocis-spp": {},
     "epipagis-peritalis": {},
     "epiparbattia-gloriosalis": {},
-    "epipaschiinae-genera-spp": {},
+    "epipaschiinae-genera-spp": {
+        "name": "Animals spp."
+    },
     "epiplema-bicaudata": {},
     "epiplema-fulvilinea": {},
     "epiplema-fuscifrons": {},
@@ -5336,9 +5466,13 @@
     "episothalma-robustaria": {},
     "episparis-costistriga": {},
     "episparis-exprimens": {},
-    "episparis-liturata": {},
+    "episparis-liturata": {
+        "name": "Spotted Episparis"
+    },
     "episparis-tortuosalis": {},
-    "episteme-adulatrix": {},
+    "episteme-adulatrix": {
+        "name": "Blue-spotted Forester Moth"
+    },
     "episteme-latimargo": {},
     "episteme-maculatrix": {},
     "episteme-nipalensis": {},
@@ -5352,18 +5486,24 @@
     "erebus-ephesperis": {},
     "erebus-gemmans": {},
     "erebus-glaucopis": {},
-    "erebus-hieroglyphica": {},
+    "erebus-hieroglyphica": {
+        "name": "White-barred Owl Moth"
+    },
     "erebus-jaintiana": {},
     "erechthias-spp": {},
     "eressa-aperiens": {},
-    "eressa-confinis": {},
+    "eressa-confinis": {
+        "name": "Common Wasp-Moth"
+    },
     "eressa-multigutta": {},
     "eressa-spp": {},
     "eretmocera-impactella": {},
     "ericeia-eriophora": {},
     "ericeia-pertendens": {},
     "ericeia-spp": {},
-    "eriocottidae-genera-spp": {},
+    "eriocottidae-genera-spp": {
+        "name": "Old World Spiny-winged Moths spp."
+    },
     "eristena-spp": {},
     "ernolatia-moorei": {},
     "erpis-macularis": {},
@@ -5374,30 +5514,46 @@
     "etanna-albonotata": {},
     "etanna-basalis": {},
     "etanna-spp": {},
-    "eterusia-aedea": {},
+    "eterusia-aedea": {
+        "name": "Red Slug Caterpillar"
+    },
     "eterusia-raja": {},
     "ethmia-lineatonotella": {},
     "ethmia-spp": {},
     "eublemma-abrupta": {},
-    "eublemma-accedens": {},
+    "eublemma-accedens": {
+        "name": "Banner Eublemma"
+    },
     "eublemma-amabilis": {},
-    "eublemma-baccalix": {},
-    "eublemma-cochylioides": {},
+    "eublemma-baccalix": {
+        "name": "Lined Eublemma"
+    },
+    "eublemma-cochylioides": {
+        "name": "Pink-barred Eublemma"
+    },
     "eublemma-dimidialis": {},
     "eublemma-quadrapex": {},
     "eublemma-rivula": {},
     "eublemma-roseana": {},
     "eublemma-roseonivea": {},
-    "eublemma-scitula": {},
+    "eublemma-scitula": {
+        "name": "Grey Eublemma"
+    },
     "eublemma-semirufa": {},
     "eublemma-spp": {},
     "eublemma-versicolor": {},
-    "euchromia-polymena": {},
-    "euclasta-spp": {},
+    "euchromia-polymena": {
+        "name": "Painted Handmaiden Moth"
+    },
+    "euclasta-spp": {
+        "name": "Mock Bluestem spp."
+    },
     "eucyclodes-aureofulva": {},
     "eucyclodes-discipennata": {},
     "eucyclodes-divapala-complex": {},
-    "eucyclodes-gavissima": {},
+    "eucyclodes-gavissima": {
+        "name": "Oriental Orange Banded Green Geometer Moth"
+    },
     "eucyclodes-pastor": {},
     "eucyclodes-picturata": {},
     "eucyclodes-sanguilineata": {},
@@ -5407,8 +5563,12 @@
     "eudocima-cajeta": {},
     "eudocima-discrepans": {},
     "eudocima-homaena": {},
-    "eudocima-hypermnestra": {},
-    "eudocima-salaminia": {},
+    "eudocima-hypermnestra": {
+        "name": "Grape Fruit Piercer"
+    },
+    "eudocima-salaminia": {
+        "name": "Green Fruit-piercing Moth"
+    },
     "eudocima-sikhimensis": {},
     "eugnathia-apiciplaga": {},
     "eugnathia-lunifera": {},
@@ -5427,7 +5587,9 @@
     "eumorphobotys-spp": {},
     "euparyphasma-albibasis": {},
     "eupithecia-albigutta": {},
-    "eupitheciini-genera-spp": {},
+    "eupitheciini-genera-spp": {
+        "name": "Pug Moths & Allies spp."
+    },
     "euplexia-chlorerythra": {},
     "euplocia-membliaria": {},
     "euproctis-antiphates": {},
@@ -5446,7 +5608,9 @@
     "eupterote-patula": {},
     "eupterote-primularis": {},
     "eupterote-undata": {},
-    "eurrhyparodes-bracteolalis": {},
+    "eurrhyparodes-bracteolalis": {
+        "name": "Yellow Blotched Pearl Moth"
+    },
     "eurrhyparodes-tricoloralis": {},
     "eurytaphria-viridulata": {},
     "eusabena-miltochristalis": {},
@@ -5458,7 +5622,9 @@
     "eustroma-mixtilineata": {},
     "eustrotia-marginata": {},
     "eutelia-spp": {},
-    "euteliidae-genera-spp": {},
+    "euteliidae-genera-spp": {
+        "name": "Euteliid Moths spp."
+    },
     "euthrix-decisa": {},
     "euthrix-fox": {},
     "euthrix-improvisa": {},
@@ -5525,7 +5691,9 @@
     "gazalina-transversa": {},
     "gelastocera-castanea": {},
     "geometra-flavifrontaria": {},
-    "geometrinae-genera-spp": {},
+    "geometrinae-genera-spp": {
+        "name": "Emerald Moths spp."
+    },
     "gerontha-spp": {},
     "gesonia-spp": {},
     "ghatarbela-bifidunca": {},
@@ -5565,12 +5733,18 @@
     "gonodontis-clelia": {},
     "gonodontis-pallida": {},
     "gonodontis-spp": {},
-    "grammodes-geometrica": {},
-    "grammodes-stolida": {},
+    "grammodes-geometrica": {
+        "name": "Geometrical Lines"
+    },
+    "grammodes-stolida": {
+        "name": "The Geometrician"
+    },
     "gunda-javanica": {},
     "gunda-ochracea": {},
     "gunda-sesostris": {},
-    "gunda-spp": {},
+    "gunda-spp": {
+        "name": "Animals spp."
+    },
     "gurna-indica": {},
     "gynautocera-papilionaria": {},
     "gyrtothripa-pusilla": {},
@@ -5584,7 +5758,9 @@
     "hallicarnia-albipectus": {},
     "hamodes-pendleburyi": {},
     "hamodes-propitia": {},
-    "haritalodes-derogata": {},
+    "haritalodes-derogata": {
+        "name": "Cotton Leaf Roller"
+    },
     "harpyia-microsticta": {},
     "harutaea-flavizona": {},
     "harutalcis-atrostipata": {},
@@ -5592,7 +5768,9 @@
     "hastina-caeruleolineata": {},
     "hastina-pluristrigata": {},
     "helicopage-hirundinalis": {},
-    "helicoverpa-assulta": {},
+    "helicoverpa-assulta": {
+        "name": "Cape Gooseberry Budworm"
+    },
     "hemichloridia-euprepia": {},
     "hemiscopis-suffusalis": {},
     "hemistola-ornata": {},
@@ -5611,7 +5789,9 @@
     "herdonia-osacesalis": {},
     "herdonia-thaiensis": {},
     "herimba-atkinsoni": {},
-    "herminiinae-genera-spp": {},
+    "herminiinae-genera-spp": {
+        "name": "Litter Moths spp."
+    },
     "hermonassa-incisa": {},
     "herochroma-elaearia": {},
     "herochroma-ochreipicta": {},
@@ -5620,14 +5800,20 @@
     "herochroma-usneata": {},
     "herpetogramma-basalis": {},
     "herpetogramma-cynaralis": {},
-    "herpetogramma-licarsisalis": {},
+    "herpetogramma-licarsisalis": {
+        "name": "Grass Webworm"
+    },
     "herpetogramma-rudis": {},
     "herpetogramma-spp": {},
     "hesudra-divisa": {},
     "heterocnephes-lymphatalis": {},
     "heterolocha-falconaria": {},
-    "heterolocha-mariailgeae": {},
-    "heterolocha-spp": {},
+    "heterolocha-mariailgeae": {
+        "name": "Animals"
+    },
+    "heterolocha-spp": {
+        "name": "Animals spp."
+    },
     "heterospila-nigripalpis": {},
     "heterostegane-spp": {},
     "heterostegane-subfasciata": {},
@@ -5649,12 +5835,16 @@
     "hirasa-cuprearia": {},
     "hirasa-scripturaria": {},
     "histia-flabellicornis": {},
-    "hodebertia-testalis": {},
+    "hodebertia-testalis": {
+        "name": "Incolorous Pearl"
+    },
     "holocryptis-erubescens": {},
     "homaea-clathrum": {},
     "homodes-bracteigutta": {},
     "homodes-crocea": {},
-    "homodes-spp": {},
+    "homodes-spp": {
+        "name": "Weaver Ant Mimicking Moth Caterpillars spp."
+    },
     "homodes-vivida": {},
     "homona-spp": {},
     "honeyania-ragusana": {},
@@ -5685,7 +5875,9 @@
     "hypena-iconicalis": {},
     "hypena-obacerralis": {},
     "hypena-rhombalis": {},
-    "hypeninae-genera-spp": {},
+    "hypeninae-genera-spp": {
+        "name": "Hypenine Snout Moths spp."
+    },
     "hyperaeschrella-nigribasis": {},
     "hyperlopha-cristifera": {},
     "hypersypnoides-constellata": {},
@@ -5730,7 +5922,9 @@
     "hyposidra-violescens": {},
     "hypospila-bolinoides": {},
     "hypsopygia-nigrivitta": {},
-    "hypsopygia-spp": {},
+    "hypsopygia-spp": {
+        "name": "Hayworms spp."
+    },
     "hysterura-multifaria": {},
     "iambia-harmonica": {},
     "idaea-amplipennis": {},
@@ -5748,7 +5942,9 @@
     "ilema-chloroptera": {},
     "imaus-munda": {},
     "imma-auxobathra": {},
-    "imma-mylias": {},
+    "imma-mylias": {
+        "name": "Moth"
+    },
     "immidae-genera-spp": {},
     "imosca-megastigmata": {},
     "indarbela-spp": {},
@@ -5802,12 +5998,18 @@
     "lamoria-spp": {},
     "lamprosema-spp": {},
     "lamprosema-tampiusalis": {},
-    "larentiinae-genera-spp": {},
-    "lasiocampidae-genera-spp": {},
+    "larentiinae-genera-spp": {
+        "name": "Carpet Moths spp."
+    },
+    "lasiocampidae-genera-spp": {
+        "name": "Lappet Moths spp."
+    },
     "lasiolopha-saturata": {},
     "laspeyria-excisa": {},
     "laspeyria-olivata": {},
-    "laspeyria-ruficeps": {},
+    "laspeyria-ruficeps": {
+        "name": "Rufous Hook-tip"
+    },
     "laspeyria-viridicincta": {},
     "lassaba-albidaria": {},
     "lassaba-interruptaria": {},
@@ -5821,20 +6023,28 @@
     "lemyra-stigmata": {},
     "lepidoplaga-flavicinctalis": {},
     "lepidopoda-heterogyna": {},
-    "lepidoptera-0": {},
+    "lepidoptera-0": {
+        "name": "Butterflies"
+    },
     "leptomiza-calcearia": {},
     "leptomiza-parableta": {},
-    "leucania-spp": {},
+    "leucania-spp": {
+        "name": "Whitemoths spp."
+    },
     "leucania-yu": {},
     "leucinodella-leucostola": {},
     "leucinodes-melanopalis": {},
     "leucoblepsis-excisa": {},
     "leucoblepsis-fenestraria": {},
-    "leucoma-clara": {},
+    "leucoma-clara": {
+        "name": "Oriental Three Striped Satin Moth"
+    },
     "leucostola-argyrosticta": {},
     "leuroperna-sera": {},
     "ligdia-coctata": {},
-    "limacodinae-genera-spp": {},
+    "limacodinae-genera-spp": {
+        "name": "Cup Moths spp."
+    },
     "linguisaccus-subhyalina": {},
     "liparopsis-postalbida": {},
     "lipomelia-subusta": {},
@@ -5854,7 +6064,9 @@
     "locharna-strigipennis": {},
     "lomographa-inamata": {},
     "lomographa-spp": {},
-    "longipennis-longipennis": {},
+    "longipennis-longipennis": {
+        "name": "Animals"
+    },
     "lopharthrum-comprimens": {},
     "lophobates-flavicosta": {},
     "lophophelma-costistrigaria": {},
@@ -5889,14 +6101,18 @@
     "lymantria-ampla": {},
     "lymantria-aryama": {},
     "lymantria-bivittata": {},
-    "lymantria-concolor": {},
+    "lymantria-concolor": {
+        "name": "Concolorous Tussock Moth"
+    },
     "lymantria-fuliginosa": {},
     "lymantria-grandis": {},
     "lymantria-grisea": {},
     "lymantria-incerta": {},
     "lymantria-lepcha": {},
     "lymantria-nussi": {},
-    "lymantria-obfuscata": {},
+    "lymantria-obfuscata": {
+        "name": "Obfuscated Lymantria"
+    },
     "lymantria-plumbalis": {},
     "lymantria-semicincta": {},
     "lymantria-serva": {},
@@ -5910,7 +6126,9 @@
     "mabra-nigriscripta": {},
     "macaldenia-palumba": {},
     "macaretaera-hesperis": {},
-    "macariini-genera-spp": {},
+    "macariini-genera-spp": {
+        "name": "Angle Moths And Allies spp."
+    },
     "macdunnoughia-tetragona": {},
     "maceda-mansueta": {},
     "macohasa-orientalis": {},
@@ -5926,10 +6144,14 @@
     "macrocilix-mysticata": {},
     "macroglossum-corythus": {},
     "macroglossum-regulus": {},
-    "macroglossum-spp": {},
+    "macroglossum-spp": {
+        "name": "Hummingbird Hawkmoths spp."
+    },
     "macrohastina-gemmifera": {},
     "mahanta-quadrilinea": {},
-    "mahoba-irrorata": {},
+    "mahoba-irrorata": {
+        "name": "Dewy Tussock Moth"
+    },
     "maliattha-erecta": {},
     "maliattha-euryzona": {},
     "maliattha-fervens": {},
@@ -5950,7 +6172,9 @@
     "manoba-lativittata": {},
     "manoba-tristicta": {},
     "manulea-spp": {},
-    "marasmia-poeyalis": {},
+    "marasmia-poeyalis": {
+        "name": "Lesser Rice-leafroller"
+    },
     "maruca-amboinalis": {},
     "marumba-indicus": {},
     "marumba-irata": {},
@@ -6000,7 +6224,9 @@
     "metanastria-hyrtaca": {},
     "metanastria-spp": {},
     "metapercnia-ductaria": {},
-    "metarbelidae-genera-spp": {},
+    "metarbelidae-genera-spp": {
+        "name": "Old World Goat Moths spp."
+    },
     "metaschalis-disrupta": {},
     "metaterpna-differens": {},
     "meteugoa-ochrivena": {},
@@ -6016,7 +6242,9 @@
     "microloxia-indecretata": {},
     "microloxia-spp": {},
     "micromelalopha-spp": {},
-    "micronia-aculeata": {},
+    "micronia-aculeata": {
+        "name": "Grey Swallowtail Moth"
+    },
     "micronidia-simpliciata": {},
     "microselene-mesostipa": {},
     "microselene-mopsa": {},
@@ -6079,7 +6307,9 @@
     "nacoleia-commixta": {},
     "nacoleia-spp": {},
     "nagadeba-indecoralis": {},
-    "nagia-linteola": {},
+    "nagia-linteola": {
+        "name": "Butterflies"
+    },
     "nagiella-quadrimaculalis": {},
     "namangana-cashmirensis": {},
     "nannoarctia-dentata": {},
@@ -6088,7 +6318,9 @@
     "narosa-argentipuncta": {},
     "narosa-conspersa": {},
     "narosa-spp": {},
-    "nausinoe-geometralis": {},
+    "nausinoe-geometralis": {
+        "name": "Measured Pearl"
+    },
     "nausinoe-perspectata": {},
     "naxa-textilis": {},
     "naxidia-irrorata": {},
@@ -6110,13 +6342,17 @@
     "neohipparchus-maculata": {},
     "neohipparchus-spp": {},
     "neohipparchus-vallata": {},
-    "neomusotima-conspurcatalis": {},
+    "neomusotima-conspurcatalis": {
+        "name": "Lygodium Defoliator Moth"
+    },
     "neopheosia-fasciata": {},
     "neoreta-castanea": {},
     "neoreta-olga": {},
     "nephelimorpha-argentilinea": {},
     "nephelomilta-suffusa": {},
-    "nepita-conferta": {},
+    "nepita-conferta": {
+        "name": "Footman Moth"
+    },
     "netria-multispinae": {},
     "netria-spp": {},
     "netria-viridescens": {},
@@ -6126,15 +6362,21 @@
     "nisaga-simplex": {},
     "nistra-coelatalis": {},
     "noctuides-melanophia": {},
-    "noctuinae-genera-spp": {},
+    "noctuinae-genera-spp": {
+        "name": "Cutworms And Dart Moths spp."
+    },
     "nodaria-spp": {},
     "nola-infralba": {},
     "nola-internella-analis-complex": {},
     "nola-lucidalis": {},
     "nola-spp": {},
-    "nola-taeniata": {},
+    "nola-taeniata": {
+        "name": "Hairy Rice Caterpillar"
+    },
     "nolasena-ferrifervens": {},
-    "nolinae-genera-spp": {},
+    "nolinae-genera-spp": {
+        "name": "Nolid Moths spp."
+    },
     "noorda-blitealis": {},
     "noorda-spp": {},
     "nordstromia-bicostata": {},
@@ -6152,7 +6394,9 @@
     "notodontella-ferrifusa": {},
     "notodontella-tenebrosa": {},
     "notodontella-viridinota": {},
-    "notodontidae-genera-spp": {},
+    "notodontidae-genera-spp": {
+        "name": "Prominent Moths spp."
+    },
     "notonagemia-analis": {},
     "nudaria-fasciata": {},
     "nudaria-fumidisca": {},
@@ -6162,14 +6406,18 @@
     "nyctemera-arctata": {},
     "nyctemera-carissima": {},
     "nyctemera-cenis": {},
-    "nyctemera-coleta": {},
+    "nyctemera-coleta": {
+        "name": "Marbled White Moth"
+    },
     "nyctemera-hampsoni": {},
     "nyctemera-lacticinia": {},
     "nycteola-mesoplaga": {},
     "nycteola-spp": {},
     "nygmia-icilia": {},
     "nygmia-plana": {},
-    "nygmiini-genera-spp": {},
+    "nygmiini-genera-spp": {
+        "name": "Animals spp."
+    },
     "nymphicula-blandialis": {},
     "nymphicula-trimacula": {},
     "obeidia-lucifera": {},
@@ -6192,7 +6440,9 @@
     "oglasa-hypenoides": {},
     "olene-inclusa": {},
     "olepa-ricini": {},
-    "omiodes-indicata": {},
+    "omiodes-indicata": {
+        "name": "Bean-leaf Webworm Moth"
+    },
     "omiodes-maculicostalis": {},
     "omiodes-milvinalis": {},
     "omiodes-spp": {},
@@ -6204,7 +6454,9 @@
     "omphisa-repetitalis": {},
     "ophiorrhabda-mormopa": {},
     "ophisma-gravata": {},
-    "ophiusa-disjungens": {},
+    "ophiusa-disjungens": {
+        "name": "Guava Moth"
+    },
     "ophiusa-olista": {},
     "ophiusa-spp": {},
     "ophiusa-trapezium": {},
@@ -6220,7 +6472,9 @@
     "opsyra-chalcoela": {},
     "opula-mollis": {},
     "oraesia-argyrosigna": {},
-    "oraesia-emarginata": {},
+    "oraesia-emarginata": {
+        "name": "Fruit Piercing Moth"
+    },
     "oreta-ancora": {},
     "oreta-extensa": {},
     "oreta-fuscopurpurea": {},
@@ -6233,7 +6487,9 @@
     "oreta-suffusa": {},
     "oreta-vatama": {},
     "organopoda-carnearia": {},
-    "orgyiini-genera-spp": {},
+    "orgyiini-genera-spp": {
+        "name": "Animals spp."
+    },
     "ornithospila-avicularia": {},
     "ornithospila-esmeralda": {},
     "ornithospila-lineata": {},
@@ -6257,7 +6513,9 @@
     "orybina-kobesi": {},
     "orybina-plangonalis": {},
     "ostrinia-spp": {},
-    "ourapteryx-clara": {},
+    "ourapteryx-clara": {
+        "name": "Clara's Swallowtailed Moth"
+    },
     "ourapteryx-convergens": {},
     "ourapteryx-dierli": {},
     "ourapteryx-margaritata": {},
@@ -6303,13 +6561,19 @@
     "palpifer-sexnotatus": {},
     "palpifer-spp": {},
     "palpifer-taprobanus": {},
-    "palpita-annulifer-complex": {},
-    "palpita-spp": {},
+    "palpita-annulifer-complex": {
+        "name": "Palpita Moths"
+    },
+    "palpita-spp": {
+        "name": "Palpita Moths spp."
+    },
     "palpita-warrenalis": {},
     "palpoctenidia-phoenicosoma": {},
     "pandesma-spp": {},
     "pangora-distorta": {},
-    "pangora-matherana": {},
+    "pangora-matherana": {
+        "name": "Matheran Moth"
+    },
     "pangrapta-albistigma": {},
     "pangrapta-shivula": {},
     "panilla-costipunctata": {},
@@ -6345,11 +6609,17 @@
     "paraona-splendens": {},
     "parapholodes-fuliginea": {},
     "parapoynx-affinialis": {},
-    "parapoynx-bilinealis": {},
+    "parapoynx-bilinealis": {
+        "name": "Streaked China-mark"
+    },
     "parapoynx-crisonalis": {},
-    "parapoynx-fluctuosalis": {},
+    "parapoynx-fluctuosalis": {
+        "name": "Waved China-mark"
+    },
     "parapoynx-spp": {},
-    "parapoynx-stagnalis": {},
+    "parapoynx-stagnalis": {
+        "name": "Rice Case Bearer"
+    },
     "parapoynx-villidalis": {},
     "parapoynx-votalis": {},
     "parapsestis-lichenea": {},
@@ -6360,7 +6630,9 @@
     "parasynegia-pluristriaria": {},
     "pardasena-verna": {},
     "pardomima-amyntusalis": {},
-    "pareuchaetes-pseudoinsulata": {},
+    "pareuchaetes-pseudoinsulata": {
+        "name": "Siam Weed Defoliator"
+    },
     "parochmastis-spp": {},
     "parotis-marginata-complex": {},
     "parotis-spp": {},
@@ -6431,9 +6703,13 @@
     "photoscotosia-miniosata": {},
     "photoscotosia-spp": {},
     "phragmacossia-brahmana": {},
-    "phycitinae-genera-spp": {},
+    "phycitinae-genera-spp": {
+        "name": "Knot-horn Moths spp."
+    },
     "phycodes-radiata": {},
-    "phycodes-spp": {},
+    "phycodes-spp": {
+        "name": "Phycodes Guenée (1852) Non Richter (1850) [homonym] spp."
+    },
     "phyllodes-consobrina": {},
     "phyllodes-eyndhovii": {},
     "physetobasis-annulata": {},
@@ -6453,7 +6729,9 @@
     "pilipectus-cyclopis": {},
     "pindara-illibata": {},
     "pingasa-alba": {},
-    "pingasa-chlora": {},
+    "pingasa-chlora": {
+        "name": "White Looper Moth"
+    },
     "pingasa-dispensata": {},
     "pingasa-lariaria": {},
     "pingasa-pseudoterpinaria": {},
@@ -6474,9 +6752,13 @@
     "plecoptera-bilinealis": {},
     "plecoptera-oculata": {},
     "plecoptera-recta": {},
-    "plecoptera-spp": {},
+    "plecoptera-spp": {
+        "name": "Stoneflies spp."
+    },
     "plotheia-decrescens": {},
-    "plusiinae-genera-spp": {},
+    "plusiinae-genera-spp": {
+        "name": "Plusiine Looper Moths spp."
+    },
     "plusiodonta-auripicta": {},
     "plusiopalpa-adrasta": {},
     "plutodes-costatus": {},
@@ -6491,11 +6773,17 @@
     "plutodes-subcaudata": {},
     "plutodes-transmutata": {},
     "plutodes-warreni": {},
-    "poaphilini-genera-spp": {},
+    "poaphilini-genera-spp": {
+        "name": "Animals spp."
+    },
     "pogonopygia-nigralbata": {},
     "pogonopygia-pavida": {},
-    "poliobotys-ablactalis": {},
-    "polydesma-boarmoides": {},
+    "poliobotys-ablactalis": {
+        "name": "Pearl Grey Moth"
+    },
+    "polydesma-boarmoides": {
+        "name": "Moth"
+    },
     "polymixis-albosignata": {},
     "polynesia-sunandava": {},
     "polynesia-truncapex": {},
@@ -6525,7 +6813,9 @@
     "problepsis-delphiaria": {},
     "problepsis-spp": {},
     "problepsis-vulgaris": {},
-    "procridinae-genera-spp": {},
+    "procridinae-genera-spp": {
+        "name": "Forester Moths spp."
+    },
     "progonia-kurosawai": {},
     "progonia-oileusalis": {},
     "prolophota-trigonifera": {},
@@ -6552,7 +6842,9 @@
     "pseudoblabes-oophora": {},
     "pseudocatharylla-nigrociliella": {},
     "pseudojana-incandescens": {},
-    "pseudomicronia-advocataria": {},
+    "pseudomicronia-advocataria": {
+        "name": "Two-point Moth"
+    },
     "pseudomiza-leucogonia": {},
     "pseudomiza-obliquaria": {},
     "pseudosphetta-moorei": {},
@@ -6577,18 +6869,28 @@
     "pterocyclophora-pictimargo": {},
     "pterodecta-anchora": {},
     "pterodecta-felderi": {},
-    "pterogonia-cardinalis": {},
+    "pterogonia-cardinalis": {
+        "name": "The Cardinal Moth"
+    },
     "pterogonia-episcopalis": {},
-    "pterophoridae-genera-spp": {},
+    "pterophoridae-genera-spp": {
+        "name": "Plume Moths spp."
+    },
     "pterothysanus-laticilia": {},
     "pterotopteryx-spilodesma": {},
     "ptilodon-spp": {},
     "ptisciana-seminivea": {},
     "ptychopseustis-spp": {},
     "ptyomaxia-syntaractis": {},
-    "purpurata-iopasalis": {},
-    "purpurata-obfuscalis": {},
-    "purpurata-plagiatalis": {},
+    "purpurata-iopasalis": {
+        "name": "Animals"
+    },
+    "purpurata-obfuscalis": {
+        "name": "Animals"
+    },
+    "purpurata-plagiatalis": {
+        "name": "Animals"
+    },
     "pycnarmon-abraxalis": {},
     "pycnarmon-jaguaralis": {},
     "pycnarmon-lactiferalis": {},
@@ -6596,9 +6898,13 @@
     "pycnarmon-virgatalis": {},
     "pygospila-costiflexalis": {},
     "pyloetis-mimosae": {},
-    "pyralidae-genera-spp": {},
+    "pyralidae-genera-spp": {
+        "name": "Pyralid Snout Moths spp."
+    },
     "pyralis-fumipennis": {},
-    "pyrausta-spp": {},
+    "pyrausta-spp": {
+        "name": "Mint Moths spp."
+    },
     "pyrinioides-oquiho": {},
     "pyrinioides-sinuosus": {},
     "pyrosis-fulviplaga": {},
@@ -6668,7 +6974,9 @@
     "salassa-spp": {},
     "salma-nubilalis": {},
     "samea-castoralis": {},
-    "sameodes-cancellalis": {},
+    "sameodes-cancellalis": {
+        "name": "Banded Pearl"
+    },
     "sameodes-pictalis": {},
     "saptha-cypridia": {},
     "sarbanissa-albifascia": {},
@@ -6689,10 +6997,14 @@
     "scardamia-spp": {},
     "schistophleps-bipuncta": {},
     "schistophleps-spp": {},
-    "schrankia-spp": {},
+    "schrankia-spp": {
+        "name": "Schrankians spp."
+    },
     "sciorista-assignatalis": {},
     "scirpophaga-spp": {},
-    "scopariinae-genera-spp": {},
+    "scopariinae-genera-spp": {
+        "name": "Moss-eating Crambid Snout Moths spp."
+    },
     "scopelodes-kwangtungensis": {},
     "scopelodes-sericea": {},
     "scopelodes-spp": {},
@@ -6721,7 +7033,9 @@
     "semiothisops-macariata": {},
     "serratophyga-subangulata": {},
     "serrodes-campana": {},
-    "sesamia-inferens": {},
+    "sesamia-inferens": {
+        "name": "Purple Stem Borer"
+    },
     "sesapa-dentifascia": {},
     "setora-postornata": {},
     "sewa-orbiferata": {},
@@ -6764,13 +7078,19 @@
     "soritia-pulchella": {},
     "spaniocentra-lyra": {},
     "spaniocentra-spp": {},
-    "spataliini-genera-spp": {},
+    "spataliini-genera-spp": {
+        "name": "Animals spp."
+    },
     "spectroreta-hyalodisca": {},
     "speiredonia-cymosema": {},
     "speiredonia-itynx": {},
-    "speiredonia-mutabilis": {},
+    "speiredonia-mutabilis": {
+        "name": "Plain Cloak Moth"
+    },
     "speiredonia-obscura": {},
-    "sphingomorpha-chlorea": {},
+    "sphingomorpha-chlorea": {
+        "name": "Sundowner Moth"
+    },
     "sphrageidus-simlensis": {},
     "sphrageidus-spp": {},
     "sphrageidus-xanthorrhoea": {},
@@ -6788,7 +7108,9 @@
     "spodoptera-mauritia": {
         "name": "Lawn Armyworm"
     },
-    "spodoptera-spp": {},
+    "spodoptera-spp": {
+        "name": "Armyworm Moths spp."
+    },
     "squamosa-ocellata": {},
     "stathmopoda-spp": {},
     "stathmopoda-theoris": {},
@@ -6800,7 +7122,9 @@
     "stenopsestis-alternata": {},
     "stericta-divitalis": {},
     "stericta-spp": {},
-    "sterrhinae-genera-spp": {},
+    "sterrhinae-genera-spp": {
+        "name": "Waves And Mochas spp."
+    },
     "stictane-fractilinea": {},
     "stictane-obliquilinea": {},
     "stictane-rectilinea": {},
@@ -6810,12 +7134,18 @@
     "stigmatophora-strigivenata": {},
     "stigmatophora-zolotuhini": {},
     "streblote-igniflua": {},
-    "streblote-siva": {},
+    "streblote-siva": {
+        "name": "Jujube Lappet"
+    },
     "striatella-multistriata": {},
     "striatella-nigralba": {},
     "striatella-pluma": {},
-    "striatella-spp": {},
-    "striglina-scitaria": {},
+    "striatella-spp": {
+        "name": "Ammatho (Striatella) spp."
+    },
+    "striglina-scitaria": {
+        "name": "Daincha Leaf Webber"
+    },
     "striglina-spp": {},
     "strophidia-caudata": {},
     "strotihypera-semiochrea": {},
@@ -6837,7 +7167,9 @@
     "synclera-danalis": {},
     "synclera-spp": {},
     "synclera-tibialis": {},
-    "synclera-traducalis": {},
+    "synclera-traducalis": {
+        "name": "Variegated Pearl"
+    },
     "synegiodes-diffusifascia-obliquifascia": {},
     "synegiodes-histrionaria": {},
     "synegiodes-hyriaria": {},
@@ -6845,7 +7177,9 @@
     "synegiodes-spp": {},
     "syngamia-falsidicalis": {},
     "syngamia-latimarginalis": {},
-    "syntomoides-imaon": {},
+    "syntomoides-imaon": {
+        "name": "Handmaiden Moth"
+    },
     "syntypistis-comatus": {},
     "syntypistis-nigribasalis": {},
     "syntypistis-pallidifascia": {},
@@ -6900,17 +7234,23 @@
     "tethea-albicosta": {},
     "tethea-consimilis": {},
     "tethea-oberthueri": {},
-    "tetragonus-catamitus": {},
+    "tetragonus-catamitus": {
+        "name": "Common Butterfly Moth"
+    },
     "teulisna-inducta": {},
     "teulisna-karena": {},
-    "teulisna-spp": {},
+    "teulisna-spp": {
+        "name": "Lophoneura spp."
+    },
     "teulisna-tumida": {},
     "teulisna-unicornuta": {},
     "teuloma-nebulosa": {},
     "teuloma-oblitterans": {},
     "thaumetopoea-cheela": {},
     "theorica-malnadense": {},
-    "thespea-bicolor": {},
+    "thespea-bicolor": {
+        "name": "Green Rice Moth"
+    },
     "thetidia-radiata": {},
     "thinopteryx-crocoptera": {},
     "thinopteryx-nebulosa": {},
@@ -6926,7 +7266,9 @@
     "thyrassia-penangae": {},
     "thyrassia-subcordata": {},
     "thyrassia-virescens": {},
-    "thyrididae-genera-spp": {},
+    "thyrididae-genera-spp": {
+        "name": "Window-winged Moths spp."
+    },
     "thysanoidma-octalis": {},
     "thysanoidma-stellata": {},
     "thysanoplusia-intermixta": {},
@@ -6949,7 +7291,9 @@
     "tinolius-hypsana": {},
     "tinolius-quadrimaculatus": {},
     "tiracola-aureata": {},
-    "tiracola-plagiata": {},
+    "tiracola-plagiata": {
+        "name": "Cacao Armyworm"
+    },
     "tiracola-spp": {},
     "tiruvaca-hollowayi": {},
     "tiruvaca-subcostalis": {},
@@ -6958,12 +7302,16 @@
     "titulcia-eximia": {},
     "toccolosida-rubriceps": {},
     "tonica-niviferana": {},
-    "tortricidae-genera-spp": {},
+    "tortricidae-genera-spp": {
+        "name": "Tortrix Moths spp."
+    },
     "tortriciforma-viridipuncta": {},
     "trabala-spp": {},
     "trabala-viridana": {},
     "trachea-auriplena": {},
-    "traminda-mundissima": {},
+    "traminda-mundissima": {
+        "name": "Acacia Blood Vein Moth"
+    },
     "trichophysetis-hampsoni": {},
     "trichopterigia-spp": {},
     "trichosea-spp": {},
@@ -6976,16 +7324,24 @@
     "tridrepana-septempunctata": {},
     "tridrepana-spp": {},
     "trigonodes-disjuncta": {},
-    "trigonodes-hyppasia": {},
-    "trilocha-varians": {},
-    "triphosa-spp": {},
+    "trigonodes-hyppasia": {
+        "name": "Triangles"
+    },
+    "trilocha-varians": {
+        "name": "Greenish Silk-Moth"
+    },
+    "triphosa-spp": {
+        "name": "Tissue Moths spp."
+    },
     "trischalis-subaurana": {},
     "trisula-variegata": {},
     "trisuloides-sericea": {},
     "tropacme-cupreimargo": {},
     "trotocraspeda-divaricata": {},
     "trymalitis-margarias": {},
-    "trypanophora-semihyalina": {},
+    "trypanophora-semihyalina": {
+        "name": "Semi-hyaline Zygaenid Moth"
+    },
     "trypanophora-spp": {},
     "turnaca-spp": {},
     "tyana-callichlora": {},
@@ -7004,12 +7360,18 @@
     "tyspanodes-nigrolinealis": {},
     "tyspanodes-spp": {},
     "udea-renalis": {},
-    "udea-spp": {},
+    "udea-spp": {
+        "name": "Celery Leaftier spp."
+    },
     "ulopeza-semivialis": {},
     "uncobotyodes-patulalis": {},
     "urapteroides-astheniata": {},
-    "utetheisa-spp": {},
-    "utetheisa-varians": {},
+    "utetheisa-spp": {
+        "name": "Rattlepod Moths spp."
+    },
+    "utetheisa-varians": {
+        "name": "Rattlepod Moths"
+    },
     "uthinia-albisignalis": {},
     "vamuna-alboluteola": {},
     "vamuna-bipars": {},
@@ -7031,9 +7393,13 @@
     "xandrames-dholaria": {},
     "xandrames-latiferaria": {},
     "xanthanomis-vomeroi": {},
-    "xanthodes-albago": {},
+    "xanthodes-albago": {
+        "name": "Cream Drab"
+    },
     "xanthodes-intersepta": {},
-    "xanthodes-transversa": {},
+    "xanthodes-transversa": {
+        "name": "Transverse Moth"
+    },
     "xanthorhoe-saturata": {},
     "xanthorhoe-spp": {},
     "xenochroa-biviata": {},
@@ -7064,7 +7430,9 @@
     "zeheba-aureata": {},
     "zeheba-aureatoides": {},
     "zeuzera-multistrigata": {},
-    "zeuzerini-genera-spp": {},
+    "zeuzerini-genera-spp": {
+        "name": "Animals spp."
+    },
     "ziridava-rubridisca": {},
     "zitha-spp": {},
     "zitha-tactilis": {},
@@ -7074,7 +7442,9 @@
     "zurobata-intractata": {},
     "zurobata-rorata": {},
     "zurobata-vacillans": {},
-    "zygaenidae-genera-spp": {},
+    "zygaenidae-genera-spp": {
+        "name": "Burnet Moths spp."
+    },
     "zythos-avellanea": {},
     "agrotis-segetum": {
         "name": "Common Cutworm / Turnip Moth"

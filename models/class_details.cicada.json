@@ -31,7 +31,9 @@
     "calcagninus-picturatus": {},
     "callogaeana-festiva": {},
     "changa-sita": {},
-    "chremistica-ribhoi": {},
+    "chremistica-ribhoi": {
+        "name": "World Cup Cicada"
+    },
     "chremistica-seminiger": {},
     "cicadatra-acberi": {},
     "cicadatra-inconspicua": {},
@@ -57,14 +59,18 @@
     "euterpnosia-madhava": {},
     "formotosena-montivaga": {},
     "gaeana-atkinsoni": {},
-    "gaeana-maculata": {},
+    "gaeana-maculata": {
+        "name": "Speckled Black Cicada"
+    },
     "graptotettix-guttatus": {},
     "graptotettix-thoracicus": {},
     "haphsa-durga": {},
     "haphsa-nicomache": {},
     "haphsa-scitula": {},
     "huechys-incarnata": {},
-    "huechys-sanguinea": {},
+    "huechys-sanguinea": {
+        "name": "Black And Scarlet Cicada"
+    },
     "hyalessa-expansa": {},
     "hyalessa-mahoni": {},
     "hyalessa-mahoni-0": {},
@@ -104,7 +110,9 @@
     "platylomia-ficulnea": {},
     "platylomia-insignis": {},
     "platylomia-larus": {},
-    "platylomia-operculata": {},
+    "platylomia-operculata": {
+        "name": "Mineral Water Cicada"
+    },
     "platylomia-radha": {},
     "platylomia-vibrans": {},
     "platypleura-affinis": {},
@@ -181,7 +189,9 @@
     "abroma-apicalis": {},
     "balinta-pulchella": {},
     "balinta-sanguiniventris": {},
-    "birrima-varians": {},
+    "birrima-varians": {
+        "name": "Black Tree-ticker"
+    },
     "calcagninus-divaricatus": {},
     "calcagninus-nilgirensis": {},
     "callogaeana-annamensis": {},
@@ -189,15 +199,21 @@
     "champaka-spinosa": {},
     "chremistica-bimaculata": {},
     "chremistica-germana": {},
-    "chremistica-mixta": {},
+    "chremistica-mixta": {
+        "name": "Leafhopper"
+    },
     "chremistica-nigra": {},
-    "chremistica-ochracea": {},
+    "chremistica-ochracea": {
+        "name": "Peaceful Cicada"
+    },
     "chremistica-tridentigera": {},
     "chremistica-viridis": {},
     "cicada-complex": {},
     "cicada-conspurcata": {},
     "cicada-olivierana": {},
-    "cicada-orni": {},
+    "cicada-orni": {
+        "name": "Ash Cicada"
+    },
     "cicadatra-anoea": {},
     "cicadatra-gingat": {},
     "cicadatra-intermedia": {},
@@ -208,17 +224,25 @@
     "cicadetta-inglisi": {},
     "cicadetta-intermedia": {},
     "cicadetta-minuta": {},
-    "cryptotympana-aquila": {},
-    "cryptotympana-atrata": {},
+    "cryptotympana-aquila": {
+        "name": "Batwing Cicada"
+    },
+    "cryptotympana-atrata": {
+        "name": "Eastern Horse Cicada"
+    },
     "cryptotympana-auropilosa": {},
     "cryptotympana-edwardsi": {},
-    "cryptotympana-facialis": {},
+    "cryptotympana-facialis": {
+        "name": "Black Giant Cicada"
+    },
     "cryptotympana-holsti": {},
     "cryptotympana-mandarina": {},
     "cryptotympana-takasagona": {},
     "cryptotympana-timorica": {},
     "cryptotympana-varicolor": {},
-    "diceroprocta-semicincta": {},
+    "diceroprocta-semicincta": {
+        "name": "Sonoran Flag-Bearer"
+    },
     "dundubia-ensifera": {},
     "dundubia-laterocurvata": {},
     "dundubia-myitkyinensis": {},
@@ -252,7 +276,9 @@
     "macrosemia-tonkiniana": {},
     "mata-rama": {},
     "maua-quadrituberculata": {},
-    "megapomponia-imperatoria": {},
+    "megapomponia-imperatoria": {
+        "name": "Empress Cicada"
+    },
     "meimuna-gamameda": {},
     "meimuna-pallida": {},
     "meimuna-tavoyana": {},
@@ -260,7 +286,9 @@
     "melampsalta-mogannia": {},
     "mogannia-aurea": {},
     "mogannia-conica": {},
-    "mogannia-hebes": {},
+    "mogannia-hebes": {
+        "name": "Grass Cicada"
+    },
     "mogannia-nasalis": {},
     "mogannia-spurcata": {},
     "mogannia-venutissima": {},
@@ -276,7 +304,9 @@
     "platypleura-inglisi": {},
     "platypleura-intermedia": {},
     "platypleura-nigrosignata": {},
-    "platypleura-stridula": {},
+    "platypleura-stridula": {
+        "name": "Typical Orangewing Cicada"
+    },
     "platypleura-takasagona": {},
     "platypleura-testacea": {},
     "platypleura-westwoodi": {},
@@ -285,8 +315,12 @@
     "pomponia-picta": {},
     "pomponia-secreta": {},
     "pomponia-zebra": {},
-    "proarna-hilaris": {},
-    "proarna-shaoshia": {},
+    "proarna-hilaris": {
+        "name": "Caribbean Lichen Cicada"
+    },
+    "proarna-shaoshia": {
+        "name": "Common Lichen Cicadas"
+    },
     "psalmocharias-balochii": {},
     "psalmocharias-chitralensis": {},
     "psalmocharias-gizarensis": {},
@@ -303,7 +337,9 @@
     "talainga-japrona": {},
     "talainga-naga": {},
     "tanna-chekiangensis": {},
-    "tanna-japonensis": {},
+    "tanna-japonensis": {
+        "name": "Evening Cicada"
+    },
     "tanna-minor": {},
     "taungia-abnormis": {},
     "terpnosia-abdullah": {},
