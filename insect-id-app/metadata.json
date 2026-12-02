@@ -27,7 +27,7 @@
         "class_details_url": "https://raw.githubusercontent.com/rakeshmalik91/insect-id/refs/heads/main/models/class_details.lepidoptera.v2alpha.json",
         "images_url": "https://drive.usercontent.google.com/download?id=1QuDThH6EAGdpoN51uPSYcCClJpwXRtG4&export=download&confirm=t&uuid=d6f92d91-aacb-4a9b-ae7a-260f049b5a01",
         "model_url": "https://drive.usercontent.google.com/download?id=1Z7RJQL2XCt8AbB7X4k8IO7wG8qa42vps&export=download&confirm=t&uuid=b0d810d4-0fe5-4a5f-a240-381f1461a914",
-        "version": 13,
+        "version": 14,
         "min_accepted_logit": -200,
         "min_accepted_softmax": 0.01,
         "accepted_classes": [
@@ -67,7 +67,7 @@
         "class_details_url": "https://raw.githubusercontent.com/rakeshmalik91/insect-id/refs/heads/main/models/class_details.odonata.json",
         "images_url": "https://drive.usercontent.google.com/download?id=1824VAebNTz2KX1laoBuOYJWS110_MoOc&export=download&confirm=t&uuid=cd4d27c2-8298-4176-877a-80ee7fbcd21f",
         "model_url": "https://drive.usercontent.google.com/download?id=15h98TW9upNsRUFbla3qjSmIaDQolh2bC&export=download&confirm=t&uuid=4f1bcc3a-4757-41b5-af6b-4a35c9bca77e",
-        "version": 12,
+        "version": 13,
         "min_accepted_logit": -50,
         "min_accepted_softmax": 0.05,
         "accepted_classes": [
@@ -103,7 +103,7 @@
         "class_details_url": "https://raw.githubusercontent.com/rakeshmalik91/insect-id/refs/heads/main/models/class_details.cicada.json",
         "images_url": "https://drive.usercontent.google.com/download?id=1BbUS15PMajfikdXmY5kPkM3e0uW8vZ6V&export=download",
         "model_url": "https://drive.usercontent.google.com/download?id=1xLBQjaRWm9iJqUJen1hx41lePGqUDUgf&export=download&confirm=t&uuid=0a03f119-7ac8-4e62-a9f6-6fa091ca1e36",
-        "version": 8,
+        "version": 9,
         "min_accepted_logit": -50,
         "min_accepted_softmax": 0.05,
         "accepted_classes": [
@@ -138,7 +138,7 @@
         "class_details_url": "https://raw.githubusercontent.com/rakeshmalik91/insect-id/refs/heads/main/models/class_details.lepidoptera.json",
         "images_url": "https://drive.usercontent.google.com/download?id=1WU6ZkXS3GIEEBGYYQqnK89COcICNOlS2&export=download&confirm=t&uuid=245993aa-c947-4842-ad5b-58d87dd44c77",
         "model_url": "https://drive.usercontent.google.com/download?id=1BPITusCppDyxsPQ01EOmRgBeRvYGsx9_&export=download&confirm=t&uuid=84558fea-9cbb-42a4-a209-eeaadc788731",
-        "version": 7,
+        "version": 8,
         "min_accepted_logit": -30,
         "min_accepted_softmax": 0.05,
         "accepted_classes": [
@@ -176,7 +176,7 @@
         "class_details_url": "https://raw.githubusercontent.com/rakeshmalik91/insect-id/refs/heads/main/models/class_details.lepidoptera.json",
         "images_url": "https://drive.usercontent.google.com/download?id=1bxyECThiTs-GYS5Bp2-lLP5GoEBFVQjN&export=download&confirm=t&uuid=9e829992-d08c-4684-a54c-462c78e92df8",
         "model_url": "https://drive.usercontent.google.com/download?id=1Cgt1ct1pRIQcSeRL4XC9IFVEaDVzjqNs&export=download&confirm=t&uuid=657e4834-68ca-4ccf-a3fe-67bd5e49d679",
-        "version": 7,
+        "version": 8,
         "min_accepted_logit": -50,
         "min_accepted_softmax": 0.05,
         "accepted_classes": [
@@ -214,7 +214,7 @@
         "class_details_url": "https://raw.githubusercontent.com/rakeshmalik91/insect-id/refs/heads/main/models/class_details.lepidoptera.json",
         "images_url": "https://drive.usercontent.google.com/download?id=1QuDThH6EAGdpoN51uPSYcCClJpwXRtG4&export=download&confirm=t&uuid=d6f92d91-aacb-4a9b-ae7a-260f049b5a01",
         "model_url": "https://drive.usercontent.google.com/download?id=1FVknmAgmeP88Qfs4rUfVurWG1LFRKYvZ&export=download&confirm=t&uuid=e436eb0f-c415-4e1b-b0d5-7484ee7751a3",
-        "version": 15,
+        "version": 16,
         "min_accepted_logit": -60,
         "min_accepted_softmax": 0.05,
         "accepted_classes": [
@@ -255,7 +255,7 @@
         "class_details_url": "https://raw.githubusercontent.com/rakeshmalik91/insect-id/refs/heads/main/models/class_details.non_lepidoptera.json",
         "images_url": "https://drive.usercontent.google.com/download?id=1u3L5YqXCnxilYR0I294aiQaZMwGfiAyV&export=download&confirm=t&uuid=30c4aecb-07f5-4df0-b0c5-00d2f41d9cd6",
         "model_url": "https://drive.usercontent.google.com/download?id=1OmTL8v6S7Gr3POCMJ3f0Y5Mi9BhHso5u&export=download&confirm=t&uuid=dcb80997-7b64-4873-a116-33d712febfde",
-        "version": 3,
+        "version": 4,
         "min_accepted_logit": -10,
         "min_accepted_softmax": 0.2,
         "accepted_classes": [

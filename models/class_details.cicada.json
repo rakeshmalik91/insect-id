@@ -17,337 +17,889 @@
     "meimuna-duffelsi": {
         "name": "Sand Cicada"
     },
-    "abroma-bengalensis": {},
-    "abroma-maculicollis": {},
-    "abroma-nubifurca": {},
-    "ambragaeana-stellata": {},
-    "angamiana-aetherea": {},
-    "balinta-delinenda": {},
-    "balinta-octonotata": {},
-    "balinta-tenebricosa": {},
-    "basa-singularis": {},
-    "bijaurana-sita": {},
-    "bijaurana-typica": {},
-    "calcagninus-picturatus": {},
-    "callogaeana-festiva": {},
-    "changa-sita": {},
+    "abroma-bengalensis": {
+        "name": "Widehead Cicada"
+    },
+    "abroma-maculicollis": {
+        "name": "Widehead Cicada"
+    },
+    "abroma-nubifurca": {
+        "name": "Widehead Cicada"
+    },
+    "ambragaeana-stellata": {
+        "name": "Typical Cicada"
+    },
+    "angamiana-aetherea": {
+        "name": "Typical Cicada"
+    },
+    "balinta-delinenda": {
+        "name": "Typical Cicada"
+    },
+    "balinta-octonotata": {
+        "name": "Typical Cicada"
+    },
+    "balinta-tenebricosa": {
+        "name": "Typical Cicada"
+    },
+    "basa-singularis": {
+        "name": "Typical Cicada"
+    },
+    "bijaurana-sita": {
+        "name": "Largeclasper Cicada"
+    },
+    "bijaurana-typica": {
+        "name": "Largeclasper Cicada"
+    },
+    "calcagninus-picturatus": {
+        "name": "Painted Cicada"
+    },
+    "callogaeana-festiva": {
+        "name": "Typical Cicada"
+    },
+    "changa-sita": {
+        "name": "Typical Cicada"
+    },
     "chremistica-ribhoi": {
         "name": "World Cup Cicada"
     },
-    "chremistica-seminiger": {},
-    "cicadatra-acberi": {},
-    "cicadatra-inconspicua": {},
-    "cicadatra-sankara": {},
-    "cicadatra-xantes": {},
-    "cryptotympana-acuta": {},
-    "cryptotympana-corvus": {},
-    "cryptotympana-exalbida": {},
-    "cryptotympana-insularis": {},
-    "cryptotympana-intermedia": {},
-    "cryptotympana-limborgi": {},
-    "cryptotympana-recta": {},
-    "cryptotympana-vesta": {},
-    "distantalna-splendida": {},
-    "dundubia-emanatura": {},
-    "dundubia-feae": {},
-    "dundubia-nagarasingna": {},
-    "dundubia-oopaga": {},
-    "dundubia-rufivena": {},
-    "dundubia-terpsichore": {},
-    "eopycna-repanda": {},
-    "euterpnosia-crowfooti": {},
-    "euterpnosia-madhava": {},
-    "formotosena-montivaga": {},
-    "gaeana-atkinsoni": {},
+    "chremistica-seminiger": {
+        "name": "Discreet Cicada"
+    },
+    "cicadatra-acberi": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-inconspicua": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-sankara": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-xantes": {
+        "name": "Largeclasper Cicada"
+    },
+    "cryptotympana-acuta": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-corvus": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-exalbida": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-insularis": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-intermedia": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-limborgi": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-recta": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-vesta": {
+        "name": "Discreet Cicada"
+    },
+    "distantalna-splendida": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-emanatura": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-feae": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-nagarasingna": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-oopaga": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-rufivena": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-terpsichore": {
+        "name": "Typical Cicada"
+    },
+    "eopycna-repanda": {
+        "name": "Broadwing Cicada"
+    },
+    "euterpnosia-crowfooti": {
+        "name": "Painted Cicada"
+    },
+    "euterpnosia-madhava": {
+        "name": "Painted Cicada"
+    },
+    "formotosena-montivaga": {
+        "name": "Typical Cicada"
+    },
+    "gaeana-atkinsoni": {
+        "name": "Typical Cicada"
+    },
     "gaeana-maculata": {
         "name": "Speckled Black Cicada"
     },
-    "graptotettix-guttatus": {},
-    "graptotettix-thoracicus": {},
-    "haphsa-durga": {},
-    "haphsa-nicomache": {},
-    "haphsa-scitula": {},
-    "huechys-incarnata": {},
+    "graptotettix-guttatus": {
+        "name": "True Largeclasper Cicada"
+    },
+    "graptotettix-thoracicus": {
+        "name": "True Largeclasper Cicada"
+    },
+    "haphsa-durga": {
+        "name": "Typical Cicada"
+    },
+    "haphsa-nicomache": {
+        "name": "Typical Cicada"
+    },
+    "haphsa-scitula": {
+        "name": "Typical Cicada"
+    },
+    "huechys-incarnata": {
+        "name": "True Largeclasper Cicada"
+    },
     "huechys-sanguinea": {
         "name": "Black And Scarlet Cicada"
     },
-    "hyalessa-expansa": {},
-    "hyalessa-mahoni": {},
-    "hyalessa-mahoni-0": {},
-    "hyalessa-obnubila": {},
-    "hyalessa-obnubila-0": {},
-    "khimbya-diminuta": {},
-    "khimbya-evanescens": {},
-    "khimbya-immsi": {},
-    "lahugada-dohertyi": {},
-    "lemuriana-apicalis": {},
-    "leptopsaltria-andamanensis": {},
-    "leptopsaltria-samia": {},
-    "leptopsaltria-tuberosa": {},
-    "lethama-locusta": {},
-    "lycurgus-subvittus": {},
-    "macrosemia-assamensis": {},
-    "macrosemia-saturata": {},
-    "macrosemia-umbrata": {},
-    "mata-kama": {},
-    "megapomponia-intermedia": {},
-    "meimuna-cassandra": {},
-    "meimuna-microdon": {},
-    "meimuna-silhetana": {},
-    "meimuna-tripurasura": {},
-    "melampsalta-literata": {},
-    "mogannia-cyanea": {},
-    "mogannia-effecta": {},
-    "mogannia-funebris": {},
-    "mogannia-obliqua": {},
-    "mosaica-irregularis": {},
-    "orientopsaltria-fangrayae": {},
-    "oxypleura-atkinsoni": {},
-    "paharia-lacteipennis": {},
-    "pauropsalta-exaequata": {},
-    "platylomia-amicta": {},
-    "platylomia-brevis": {},
-    "platylomia-ficulnea": {},
-    "platylomia-insignis": {},
-    "platylomia-larus": {},
+    "hyalessa-expansa": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-mahoni": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-mahoni-0": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-obnubila": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-obnubila-0": {
+        "name": "Typical Cicada"
+    },
+    "khimbya-diminuta": {
+        "name": "Typical Cicada"
+    },
+    "khimbya-evanescens": {
+        "name": "Typical Cicada"
+    },
+    "khimbya-immsi": {
+        "name": "Typical Cicada"
+    },
+    "lahugada-dohertyi": {
+        "name": "Typical Cicada"
+    },
+    "lemuriana-apicalis": {
+        "name": "Widehead Cicada"
+    },
+    "leptopsaltria-andamanensis": {
+        "name": "Painted Cicada"
+    },
+    "leptopsaltria-samia": {
+        "name": "Painted Cicada"
+    },
+    "leptopsaltria-tuberosa": {
+        "name": "Painted Cicada"
+    },
+    "lethama-locusta": {
+        "name": "Typical Cicada"
+    },
+    "lycurgus-subvittus": {
+        "name": "Short Abdomen Cicada"
+    },
+    "macrosemia-assamensis": {
+        "name": "Typical Cicada"
+    },
+    "macrosemia-saturata": {
+        "name": "Typical Cicada"
+    },
+    "macrosemia-umbrata": {
+        "name": "Typical Cicada"
+    },
+    "mata-kama": {
+        "name": "Typical Cicada"
+    },
+    "megapomponia-intermedia": {
+        "name": "Typical Cicada"
+    },
+    "meimuna-cassandra": {
+        "name": "Typical Cicada"
+    },
+    "meimuna-microdon": {
+        "name": "Typical Cicada"
+    },
+    "meimuna-silhetana": {
+        "name": "Typical Cicada"
+    },
+    "meimuna-tripurasura": {
+        "name": "Typical Cicada"
+    },
+    "melampsalta-literata": {
+        "name": "True Largeclasper Cicada"
+    },
+    "mogannia-cyanea": {
+        "name": "Largeclasper Cicada"
+    },
+    "mogannia-effecta": {
+        "name": "Largeclasper Cicada"
+    },
+    "mogannia-funebris": {
+        "name": "Largeclasper Cicada"
+    },
+    "mogannia-obliqua": {
+        "name": "Largeclasper Cicada"
+    },
+    "mosaica-irregularis": {
+        "name": "Painted Cicada"
+    },
+    "orientopsaltria-fangrayae": {
+        "name": "Typical Cicada"
+    },
+    "oxypleura-atkinsoni": {
+        "name": "Sharpcollar Cicada"
+    },
+    "paharia-lacteipennis": {
+        "name": "Typical Cicada"
+    },
+    "pauropsalta-exaequata": {
+        "name": "Squawker"
+    },
+    "platylomia-amicta": {
+        "name": "Typical Cicada"
+    },
+    "platylomia-brevis": {
+        "name": "Typical Cicada"
+    },
+    "platylomia-ficulnea": {
+        "name": "Typical Cicada"
+    },
+    "platylomia-insignis": {
+        "name": "Typical Cicada"
+    },
+    "platylomia-larus": {
+        "name": "Typical Cicada"
+    },
     "platylomia-operculata": {
         "name": "Mineral Water Cicada"
     },
-    "platylomia-radha": {},
-    "platylomia-vibrans": {},
-    "platypleura-affinis": {},
-    "platypleura-andamana": {},
-    "platypleura-assamensis": {},
-    "platypleura-badia": {},
-    "platypleura-basialba": {},
-    "platypleura-basiviridis": {},
-    "platypleura-bufo": {},
-    "platypleura-capitata": {},
-    "platypleura-cervina": {},
-    "platypleura-coelebs": {},
-    "platypleura-hampsoni": {},
-    "platypleura-insignis": {},
-    "platypleura-mackinnoni": {},
-    "platypleura-nobilis": {},
-    "platypleura-octoguttata": {},
-    "platypleura-polita": {},
-    "platypleura-poorvachala": {},
-    "platypleura-sphinx": {},
-    "platypleura-watsoni": {},
-    "polyneura-ducalis": {},
-    "pomponia-cinctimanus": {},
-    "pomponia-cyanea": {},
-    "pomponia-linearis": {},
-    "pomponia-ramifera": {},
-    "pomponia-solitaria": {},
-    "pomponia-sp": {},
-    "pomponia-surya": {},
-    "pomponia-urania": {},
-    "psalmocharias-rugipennis": {},
-    "purana-campanula": {},
-    "purana-guttularis": {},
-    "purana-morrisi": {},
-    "purana-tigrina": {},
-    "quintilia-pomponia": {},
-    "rustia-apicata": {},
-    "rustia-dentivitta": {},
-    "rustia-kodagura": {},
-    "rustia-maculata": {},
-    "rustia-marginatus": {},
-    "rustia-minuta": {},
-    "rustia-tigrina": {},
-    "scieroptera-fumigata": {},
-    "scieroptera-splendidula": {},
-    "sulphogaeana-sulphurea": {},
-    "talainga-binghami": {},
-    "tanna-bhutanensis": {},
-    "tanna-tigroides": {},
-    "terpnosia-andersoni": {},
-    "terpnosia-clio": {},
-    "terpnosia-collina": {},
-    "terpnosia-confusa": {},
-    "terpnosia-ganesa": {},
-    "terpnosia-jenkinsi": {},
-    "terpnosia-maculipes": {},
-    "terpnosia-oberthuri": {},
-    "terpnosia-ransonneti": {},
-    "terpnosia-ridens": {},
-    "terpnosia-stipata": {},
-    "terpnosia-versicolor": {},
-    "tibeta-zenobia": {},
-    "tibicina-casyapae": {},
-    "tibicina-reticulata": {},
-    "tosena-albata": {},
-    "tosena-dives": {},
-    "tosena-mearesiana": {},
-    "tosena-melanoptera": {},
+    "platylomia-radha": {
+        "name": "Typical Cicada"
+    },
+    "platylomia-vibrans": {
+        "name": "Typical Cicada"
+    },
+    "platypleura-affinis": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-andamana": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-assamensis": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-badia": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-basialba": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-basiviridis": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-bufo": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-capitata": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-cervina": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-coelebs": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-hampsoni": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-insignis": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-mackinnoni": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-nobilis": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-octoguttata": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-polita": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-poorvachala": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-sphinx": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-watsoni": {
+        "name": "Orangewing Cicadas"
+    },
+    "polyneura-ducalis": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-cinctimanus": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-cyanea": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-linearis": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-ramifera": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-solitaria": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-sp": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-surya": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-urania": {
+        "name": "Typical Cicada"
+    },
+    "psalmocharias-rugipennis": {
+        "name": "Largeclasper Cicada"
+    },
+    "purana-campanula": {
+        "name": "Painted Cicada"
+    },
+    "purana-guttularis": {
+        "name": "Painted Cicada"
+    },
+    "purana-morrisi": {
+        "name": "Painted Cicada"
+    },
+    "purana-tigrina": {
+        "name": "Painted Cicada"
+    },
+    "quintilia-pomponia": {
+        "name": "Karoo Cicada"
+    },
+    "rustia-apicata": {
+        "name": "Painted Cicada"
+    },
+    "rustia-dentivitta": {
+        "name": "Painted Cicada"
+    },
+    "rustia-kodagura": {
+        "name": "Painted Cicada"
+    },
+    "rustia-maculata": {
+        "name": "Painted Cicada"
+    },
+    "rustia-marginatus": {
+        "name": "Painted Cicada"
+    },
+    "rustia-minuta": {
+        "name": "Painted Cicada"
+    },
+    "rustia-tigrina": {
+        "name": "Painted Cicada"
+    },
+    "scieroptera-fumigata": {
+        "name": "True Largeclasper Cicada"
+    },
+    "scieroptera-splendidula": {
+        "name": "True Largeclasper Cicada"
+    },
+    "sulphogaeana-sulphurea": {
+        "name": "Typical Cicada"
+    },
+    "talainga-binghami": {
+        "name": "Typical Cicada"
+    },
+    "tanna-bhutanensis": {
+        "name": "Painted Cicada"
+    },
+    "tanna-tigroides": {
+        "name": "Painted Cicada"
+    },
+    "terpnosia-andersoni": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-clio": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-collina": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-confusa": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-ganesa": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-jenkinsi": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-maculipes": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-oberthuri": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-ransonneti": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-ridens": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-stipata": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-versicolor": {
+        "name": "Typical Cicada"
+    },
+    "tibeta-zenobia": {
+        "name": "True Largeclasper Cicada"
+    },
+    "tibicina-casyapae": {
+        "name": "Typical Cicada"
+    },
+    "tibicina-reticulata": {
+        "name": "Typical Cicada"
+    },
+    "tosena-albata": {
+        "name": "Typical Cicada"
+    },
+    "tosena-dives": {
+        "name": "Typical Cicada"
+    },
+    "tosena-mearesiana": {
+        "name": "Typical Cicada"
+    },
+    "tosena-melanoptera": {
+        "name": "Typical Cicada"
+    },
     "becquartina-goera": {
         "name": "Balpakram Butterfly Cicada"
     },
-    "abricta-brunnea": {},
-    "abricta-pusilla": {},
-    "abroma-apicalis": {},
-    "balinta-pulchella": {},
-    "balinta-sanguiniventris": {},
+    "abricta-brunnea": {
+        "name": "Widehead Cicada"
+    },
+    "abricta-pusilla": {
+        "name": "Widehead Cicada"
+    },
+    "abroma-apicalis": {
+        "name": "Widehead Cicada"
+    },
+    "balinta-pulchella": {
+        "name": "Typical Cicada"
+    },
+    "balinta-sanguiniventris": {
+        "name": "Typical Cicada"
+    },
     "birrima-varians": {
         "name": "Black Tree-ticker"
     },
-    "calcagninus-divaricatus": {},
-    "calcagninus-nilgirensis": {},
-    "callogaeana-annamensis": {},
-    "champaka-abdulla": {},
-    "champaka-spinosa": {},
-    "chremistica-bimaculata": {},
-    "chremistica-germana": {},
+    "calcagninus-divaricatus": {
+        "name": "Painted Cicada"
+    },
+    "calcagninus-nilgirensis": {
+        "name": "Painted Cicada"
+    },
+    "callogaeana-annamensis": {
+        "name": "Typical Cicada"
+    },
+    "champaka-abdulla": {
+        "name": "Typical Cicada"
+    },
+    "champaka-spinosa": {
+        "name": "Typical Cicada"
+    },
+    "chremistica-bimaculata": {
+        "name": "Discreet Cicada"
+    },
+    "chremistica-germana": {
+        "name": "Discreet Cicada"
+    },
     "chremistica-mixta": {
         "name": "Leafhopper"
     },
-    "chremistica-nigra": {},
+    "chremistica-nigra": {
+        "name": "Discreet Cicada"
+    },
     "chremistica-ochracea": {
         "name": "Peaceful Cicada"
     },
-    "chremistica-tridentigera": {},
-    "chremistica-viridis": {},
-    "cicada-complex": {},
-    "cicada-conspurcata": {},
-    "cicada-olivierana": {},
+    "chremistica-tridentigera": {
+        "name": "Discreet Cicada"
+    },
+    "chremistica-viridis": {
+        "name": "Discreet Cicada"
+    },
+    "cicada-complex": {
+        "name": "Typical Cicada"
+    },
+    "cicada-conspurcata": {
+        "name": "Typical Cicada"
+    },
+    "cicada-olivierana": {
+        "name": "Typical Cicada"
+    },
     "cicada-orni": {
         "name": "Ash Cicada"
     },
-    "cicadatra-anoea": {},
-    "cicadatra-gingat": {},
-    "cicadatra-intermedia": {},
-    "cicadatra-karachiensis": {},
-    "cicadatra-minuta": {},
-    "cicadatra-raja": {},
-    "cicadatra-walkeri": {},
-    "cicadetta-inglisi": {},
-    "cicadetta-intermedia": {},
-    "cicadetta-minuta": {},
+    "cicadatra-anoea": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-gingat": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-intermedia": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-karachiensis": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-minuta": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-raja": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadatra-walkeri": {
+        "name": "Largeclasper Cicada"
+    },
+    "cicadetta-inglisi": {
+        "name": "Small Grass Cicada"
+    },
+    "cicadetta-intermedia": {
+        "name": "Small Grass Cicadas"
+    },
+    "cicadetta-minuta": {
+        "name": "Small Grass Cicadas"
+    },
     "cryptotympana-aquila": {
         "name": "Batwing Cicada"
     },
     "cryptotympana-atrata": {
         "name": "Eastern Horse Cicada"
     },
-    "cryptotympana-auropilosa": {},
-    "cryptotympana-edwardsi": {},
+    "cryptotympana-auropilosa": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-edwardsi": {
+        "name": "Discreet Cicada"
+    },
     "cryptotympana-facialis": {
         "name": "Black Giant Cicada"
     },
-    "cryptotympana-holsti": {},
-    "cryptotympana-mandarina": {},
-    "cryptotympana-takasagona": {},
-    "cryptotympana-timorica": {},
-    "cryptotympana-varicolor": {},
+    "cryptotympana-holsti": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-mandarina": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-takasagona": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-timorica": {
+        "name": "Discreet Cicada"
+    },
+    "cryptotympana-varicolor": {
+        "name": "Discreet Cicada"
+    },
     "diceroprocta-semicincta": {
         "name": "Sonoran Flag-Bearer"
     },
-    "dundubia-ensifera": {},
-    "dundubia-laterocurvata": {},
-    "dundubia-myitkyinensis": {},
-    "dundubia-vaginata": {},
-    "emathia-aegrota": {},
-    "emathia-dup-aegrota": {},
-    "eopycna-himalayana": {},
-    "eopycna-minor": {},
-    "eopycna-montana": {},
-    "eopycna-spp": {},
-    "eopycna-verna": {},
-    "gaeana-consors": {},
-    "hamza-ciliaris": {},
-    "haphsa-bindusara": {},
-    "haphsa-karenensis": {},
-    "haphsa-stellata": {},
-    "huechys-beata": {},
-    "huechys-haematica": {},
-    "huechys-phaenicura": {},
-    "huechys-thoracica": {},
-    "hyalessa-expansa-0": {},
-    "hyalessa-melanoptera": {},
-    "hyalessa-melanoptera-0": {},
-    "hyalessa-stratoria": {},
-    "hyalessa-stratoria-0": {},
-    "hyalessa-virescens": {},
-    "karenia-ravida": {},
-    "khimbya-cuneata": {},
-    "kumanga-sandaracata": {},
-    "linguacicada-continuata": {},
-    "macrosemia-tonkiniana": {},
-    "mata-rama": {},
-    "maua-quadrituberculata": {},
+    "dundubia-ensifera": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-laterocurvata": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-myitkyinensis": {
+        "name": "Typical Cicada"
+    },
+    "dundubia-vaginata": {
+        "name": "Typical Cicada"
+    },
+    "emathia-aegrota": {
+        "name": "Largeclasper Cicada"
+    },
+    "emathia-dup-aegrota": {
+        "name": "Largeclasper Cicada"
+    },
+    "eopycna-himalayana": {
+        "name": "Broadwing Cicada"
+    },
+    "eopycna-minor": {
+        "name": "Broadwing Cicada"
+    },
+    "eopycna-montana": {
+        "name": "Broadwing Cicada"
+    },
+    "eopycna-spp": {
+        "name": "Broadwing Cicada spp."
+    },
+    "eopycna-verna": {
+        "name": "Broadwing Cicada"
+    },
+    "gaeana-consors": {
+        "name": "Typical Cicada"
+    },
+    "hamza-ciliaris": {
+        "name": "Broadwing Cicada"
+    },
+    "haphsa-bindusara": {
+        "name": "Typical Cicada"
+    },
+    "haphsa-karenensis": {
+        "name": "Typical Cicada"
+    },
+    "haphsa-stellata": {
+        "name": "Typical Cicada"
+    },
+    "huechys-beata": {
+        "name": "True Largeclasper Cicada"
+    },
+    "huechys-haematica": {
+        "name": "True Largeclasper Cicada"
+    },
+    "huechys-phaenicura": {
+        "name": "True Largeclasper Cicada"
+    },
+    "huechys-thoracica": {
+        "name": "True Largeclasper Cicada"
+    },
+    "hyalessa-expansa-0": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-melanoptera": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-melanoptera-0": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-stratoria": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-stratoria-0": {
+        "name": "Typical Cicada"
+    },
+    "hyalessa-virescens": {
+        "name": "Typical Cicada"
+    },
+    "karenia-ravida": {
+        "name": "Typical Cicada"
+    },
+    "khimbya-cuneata": {
+        "name": "Typical Cicada"
+    },
+    "kumanga-sandaracata": {
+        "name": "Largeclasper Cicada"
+    },
+    "linguacicada-continuata": {
+        "name": "True Largeclasper Cicada"
+    },
+    "macrosemia-tonkiniana": {
+        "name": "Typical Cicada"
+    },
+    "mata-rama": {
+        "name": "Typical Cicada"
+    },
+    "maua-quadrituberculata": {
+        "name": "Painted Cicada"
+    },
     "megapomponia-imperatoria": {
         "name": "Empress Cicada"
     },
-    "meimuna-gamameda": {},
-    "meimuna-pallida": {},
-    "meimuna-tavoyana": {},
-    "meimuna-velitaris": {},
-    "melampsalta-mogannia": {},
-    "mogannia-aurea": {},
-    "mogannia-conica": {},
+    "meimuna-gamameda": {
+        "name": "Typical Cicada"
+    },
+    "meimuna-pallida": {
+        "name": "Typical Cicada"
+    },
+    "meimuna-tavoyana": {
+        "name": "Typical Cicada"
+    },
+    "meimuna-velitaris": {
+        "name": "Typical Cicada"
+    },
+    "melampsalta-mogannia": {
+        "name": "True Largeclasper Cicada"
+    },
+    "mogannia-aurea": {
+        "name": "Largeclasper Cicada"
+    },
+    "mogannia-conica": {
+        "name": "Largeclasper Cicada"
+    },
     "mogannia-hebes": {
         "name": "Grass Cicada"
     },
-    "mogannia-nasalis": {},
-    "mogannia-spurcata": {},
-    "mogannia-venutissima": {},
-    "mogannia-viridis": {},
-    "nabalua-mascula": {},
-    "neotanna-thalia": {},
-    "orientopsaltria-beaudouini": {},
-    "panka-simulata": {},
-    "paratanna-parata": {},
-    "platylomia-juno": {},
-    "platylomia-lemoultii": {},
-    "platylomia-malickyi": {},
-    "platypleura-inglisi": {},
-    "platypleura-intermedia": {},
-    "platypleura-nigrosignata": {},
+    "mogannia-nasalis": {
+        "name": "Largeclasper Cicada"
+    },
+    "mogannia-spurcata": {
+        "name": "Largeclasper Cicada"
+    },
+    "mogannia-venutissima": {
+        "name": "Largeclasper Cicada"
+    },
+    "mogannia-viridis": {
+        "name": "Largeclasper Cicada"
+    },
+    "nabalua-mascula": {
+        "name": "Painted Cicada"
+    },
+    "neotanna-thalia": {
+        "name": "Cicada"
+    },
+    "orientopsaltria-beaudouini": {
+        "name": "Typical Cicada"
+    },
+    "panka-simulata": {
+        "name": "Widehead Cicada"
+    },
+    "paratanna-parata": {
+        "name": "Painted Cicada"
+    },
+    "platylomia-juno": {
+        "name": "Typical Cicada"
+    },
+    "platylomia-lemoultii": {
+        "name": "Typical Cicada"
+    },
+    "platylomia-malickyi": {
+        "name": "Typical Cicada"
+    },
+    "platypleura-inglisi": {
+        "name": "Orangewing Cicada"
+    },
+    "platypleura-intermedia": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-nigrosignata": {
+        "name": "Orangewing Cicada"
+    },
     "platypleura-stridula": {
         "name": "Typical Orangewing Cicada"
     },
-    "platypleura-takasagona": {},
-    "platypleura-testacea": {},
-    "platypleura-westwoodi": {},
-    "polyneura-laevigata": {},
-    "pomponia-adusta": {},
-    "pomponia-picta": {},
-    "pomponia-secreta": {},
-    "pomponia-zebra": {},
+    "platypleura-takasagona": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-testacea": {
+        "name": "Orangewing Cicadas"
+    },
+    "platypleura-westwoodi": {
+        "name": "Orangewing Cicada"
+    },
+    "polyneura-laevigata": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-adusta": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-picta": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-secreta": {
+        "name": "Typical Cicada"
+    },
+    "pomponia-zebra": {
+        "name": "Typical Cicada"
+    },
     "proarna-hilaris": {
         "name": "Caribbean Lichen Cicada"
     },
     "proarna-shaoshia": {
         "name": "Common Lichen Cicadas"
     },
-    "psalmocharias-balochii": {},
-    "psalmocharias-chitralensis": {},
-    "psalmocharias-gizarensis": {},
-    "psalmocharias-japokensis": {},
-    "psalmocharias-paliur": {},
-    "psalmocharias-querula": {},
-    "scieroptera-crocea": {},
-    "scieroptera-formosana": {},
-    "scieroptera-montana": {},
-    "scieroptera-sumatrana": {},
-    "shaoshia-zhangi": {},
-    "subtibicina-tigris": {},
-    "tacua-speciosa": {},
-    "talainga-japrona": {},
-    "talainga-naga": {},
-    "tanna-chekiangensis": {},
+    "psalmocharias-balochii": {
+        "name": "Largeclasper Cicada"
+    },
+    "psalmocharias-chitralensis": {
+        "name": "Largeclasper Cicada"
+    },
+    "psalmocharias-gizarensis": {
+        "name": "Largeclasper Cicada"
+    },
+    "psalmocharias-japokensis": {
+        "name": "Largeclasper Cicada"
+    },
+    "psalmocharias-paliur": {
+        "name": "Largeclasper Cicada"
+    },
+    "psalmocharias-querula": {
+        "name": "Largeclasper Cicada"
+    },
+    "scieroptera-crocea": {
+        "name": "True Largeclasper Cicada"
+    },
+    "scieroptera-formosana": {
+        "name": "True Largeclasper Cicada"
+    },
+    "scieroptera-montana": {
+        "name": "True Largeclasper Cicada"
+    },
+    "scieroptera-sumatrana": {
+        "name": "True Largeclasper Cicada"
+    },
+    "shaoshia-zhangi": {
+        "name": "Largeclasper Cicada"
+    },
+    "subtibicina-tigris": {
+        "name": "Typical Cicada"
+    },
+    "tacua-speciosa": {
+        "name": "Discreet Cicada"
+    },
+    "talainga-japrona": {
+        "name": "Typical Cicada"
+    },
+    "talainga-naga": {
+        "name": "Typical Cicada"
+    },
+    "tanna-chekiangensis": {
+        "name": "Painted Cicada"
+    },
     "tanna-japonensis": {
         "name": "Evening Cicada"
     },
-    "tanna-minor": {},
-    "taungia-abnormis": {},
-    "terpnosia-abdullah": {},
-    "terpnosia-elegans": {},
-    "terpnosia-lactea": {},
-    "terpnosia-polei": {},
-    "terpnosia-psecas": {},
-    "tettigetta-musiva": {},
-    "unduncus-connexa": {},
-    "zouga-fornicata": {}
+    "tanna-minor": {
+        "name": "Painted Cicada"
+    },
+    "taungia-abnormis": {
+        "name": "Largeclasper Cicada"
+    },
+    "terpnosia-abdullah": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-elegans": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-lactea": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-polei": {
+        "name": "Typical Cicada"
+    },
+    "terpnosia-psecas": {
+        "name": "Typical Cicada"
+    },
+    "tettigetta-musiva": {
+        "name": "True Largeclasper Cicada"
+    },
+    "unduncus-connexa": {
+        "name": "Widehead Cicada"
+    },
+    "zouga-fornicata": {
+        "name": "Narrowwing Cicadas"
+    }
 }
