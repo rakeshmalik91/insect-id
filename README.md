@@ -19,7 +19,6 @@
 Identify insects on the go with the Android application.
 
 - **[Google Play Store](https://play.google.com/store/apps/details?id=com.rakeshmalik.insectid)** (Latest Beta)
-- **APK Archives**: [Google Drive](https://drive.google.com/drive/folders/1UNogisKp3rtcOnigcibAPiNsQB-gZJpD?usp=drive_link) | [Dropbox](https://www.dropbox.com/scl/fo/5t1zgkn419ctlzkuacu3h/ACC-_MbfOOu151yPRRH25XU?rlkey=3tirqkq5xland2qx3dfa8hrda&st=0aosjy2b&dl=0)
 
 <p align="center">
 	<img src="insect-id-app/screenshots/0.jpg" alt="Screenshot" width="130" style="margin: 5px;"/>
