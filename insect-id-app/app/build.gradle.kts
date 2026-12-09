@@ -10,8 +10,8 @@ android {
         applicationId = "com.rakeshmalik.insectid"
         minSdk = 24
         targetSdk = 37
-        versionCode = 17
-        versionName = "v1.0.1 alpha"
+        versionCode = 18
+        versionName = "2026-12-09"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
