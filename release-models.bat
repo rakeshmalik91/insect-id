@@ -24,10 +24,10 @@ if %FILE_COUNT% EQU 0 (
 )
 
 for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyy.MM.dd"') do set "TODAY=%%i"
-set "RELEASE_NAME=models-%TODAY%"
+set "RELEASE_NAME=models"
 
 echo Removing older model releases from origin...
-for /f "delims=" %%R in ('gh release list --limit 100 --json tagName --jq ".[].tagName | select(startswith(\"models-\"))"') do (
+for /f "delims=" %%R in ('gh release list --limit 100 --json tagName --jq ".[].tagName | select(. == \"models\" or startswith(\"models-\"))"') do (
     echo Deleting release and tag: %%R
     gh release delete "%%R" --yes --cleanup-tag
     if errorlevel 1 (
@@ -37,7 +37,7 @@ for /f "delims=" %%R in ('gh release list --limit 100 --json tagName --jq ".[].t
 
 echo Creating GitHub release "%RELEASE_NAME%" on branch "%TARGET_BRANCH%"...
 REM GitHub Releases require a tag; --target creates the tag on the target branch
-gh release create "%RELEASE_NAME%" --target "%TARGET_BRANCH%" --title "%RELEASE_NAME%" --notes "Models release %TODAY%"
+gh release create "%RELEASE_NAME%" --target "%TARGET_BRANCH%" --title "%RELEASE_NAME%" --notes "Models release %TODAY%" --latest=false
 if errorlevel 1 (
     echo ERROR: Failed to create release "%RELEASE_NAME%".
     popd

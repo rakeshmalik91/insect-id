@@ -19,6 +19,7 @@
 Identify insects on the go with the Android application.
 
 - **[Google Play Store](https://play.google.com/store/apps/details?id=com.rakeshmalik.insectid)** (Latest Beta)
+- **[GitHub Releases](https://github.com/rakeshmalik91/insect-id/releases)** (APK & Model Downloads)
 
 <p align="center">
 	<img src="insect-id-app/screenshots/0.jpg" alt="Screenshot" width="130" style="margin: 5px;"/>
@@ -66,7 +67,7 @@ The current model is trained on **378k+ images** covering **4,767 unique species
 | [Insecta.pro](https://insecta.pro) | 25k | 5,068 | Global | Low res images |
 | [Wikipedia](https://www.wikipedia.org) | 2k | 1,825 | India | Reference only |
 
-**Model Checkpoints**: [Google Drive](https://drive.google.com/drive/folders/1FtGjLJc_JNwLs0cey3euyzUxwpids10G?usp=drive_link)
+**Model Checkpoints**: [GitHub Releases](https://github.com/rakeshmalik91/insect-id/releases/tag/models)
 **Raw Datasets**: [Google Drive](https://drive.google.com/drive/folders/10qLVcGkJlLplKjIluRc9GEyQhcqpyhhD?usp=drive_link)
 
 ## 🖥️ Command Line Tools
